@@ -9,7 +9,7 @@
 #   - aiosqlite: test chạy trên SQLite in-memory (conftest.py) - không cần
 #     Postgres cho unit tests, nhanh và cô lập
 # =============================================================================
-pytest==9.1.1
-pytest-asyncio==1.4.0
+pytest==9.2.0
+pytest-asyncio==1.5.0
 aiosqlite==0.22.1
 pytest-cov==7.1.0
