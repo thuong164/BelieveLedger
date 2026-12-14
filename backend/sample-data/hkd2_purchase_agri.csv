@@ -1,0 +1,361 @@
+transaction_date,amount,description
+2025-08-02,21000000,Phieu can thu mua nong san #CAN-2508-002 - Thu mua ca phe nhan xo lo 220kg
+2025-08-02,3500000,Phieu can thu mua nong san #CAN-2508-012 - Thu mua tieu den Dak Lak 25kg
+2025-08-03,3500000,Phieu can thu mua nong san #CAN-2508-009 - Thu mua tieu den Dak Lak 25kg
+2025-08-03,2800000,Phieu can thu mua nong san #CAN-2508-016 - Thu mua ca phe tuoi 300kg
+2025-08-05,2800000,Phieu can thu mua nong san #CAN-2508-005 - Thu mua ca phe tuoi 300kg
+2025-08-06,6200000,Phieu can thu mua nong san #CAN-2508-030 - Thu mua ca phe nhan xo Robusta 65kg
+2025-08-07,4800000,Phieu can thu mua nong san #CAN-2508-024 - Thu mua ca phe tuoi vung Cu Mgar 500kg
+2025-08-07,5500000,Phieu can thu mua nong san #CAN-2508-029 - Thu mua ca phe tuoi 550kg
+2025-08-10,2400000,Phieu can thu mua nong san #CAN-2508-010 - Thu mua ca phe nhan xo 25kg
+2025-08-10,1800000,Phieu can thu mua nong san #CAN-2508-021 - Thu mua ca phe tuoi 200kg ho nong dan
+2025-08-17,3800000,Phieu can thu mua nong san #CAN-2508-019 - Thu mua ca phe tuoi 400kg
+2025-08-18,3800000,Phieu can thu mua nong san #CAN-2508-027 - Thu mua ca phe tuoi 400kg
+2025-08-19,8200000,Phieu can thu mua nong san #CAN-2508-006 - Thu mua ca phe nhan xo lo 85kg
+2025-08-20,7500000,Phieu can thu mua nong san #CAN-2508-014 - Thu mua tieu den hat chon 55kg
+2025-08-22,4200000,Phieu can thu mua nong san #CAN-2508-015 - Thu mua tieu den hat lo 30kg
+2025-08-22,7500000,Phieu can thu mua nong san #CAN-2508-017 - Thu mua tieu den hat chon 55kg
+2025-08-23,11500000,Phieu can thu mua nong san #CAN-2508-011 - Thu mua ca phe nhan xo lo 120kg
+2025-08-23,4800000,Phieu can thu mua nong san #CAN-2508-023 - Thu mua ca phe tuoi vung Cu Mgar 500kg
+2025-08-24,5200000,Phieu can thu mua nong san #CAN-2508-013 - Thu mua ca phe nhan xo lo 55kg
+2025-08-24,1800000,Phieu can thu mua nong san #CAN-2508-022 - Thu mua ca phe tuoi 200kg ho nong dan
+2025-08-24,9800000,Phieu can thu mua nong san #CAN-2508-025 - Thu mua tieu den lo 70kg
+2025-08-26,6200000,Phieu can thu mua nong san #CAN-2508-003 - Thu mua ca phe nhan xo Robusta 65kg
+2025-08-26,2800000,Phieu can thu mua nong san #CAN-2508-007 - Thu mua ca phe tuoi 300kg
+2025-08-28,1400000,Phieu can thu mua nong san #CAN-2508-001 - Thu mua tieu kho 10kg ho nong dan
+2025-08-28,1400000,Phieu can thu mua nong san #CAN-2508-026 - Thu mua tieu kho 10kg ho nong dan
+2025-08-29,2500000,Phieu can thu mua nong san #CAN-2508-004 - Thu mua tieu den lo 18kg
+2025-08-30,7200000,Phieu can thu mua nong san #CAN-2508-018 - Thu mua ca phe nhan xo lo 75kg
+2025-08-30,5200000,Phieu can thu mua nong san #CAN-2508-028 - Thu mua ca phe nhan xo lo 55kg
+2025-08-31,1800000,Phieu can thu mua nong san #CAN-2508-008 - Thu mua ca phe tuoi 200kg ho nong dan
+2025-08-31,1400000,Phieu can thu mua nong san #CAN-2508-020 - Thu mua tieu kho 10kg ho nong dan
+2025-09-02,6300000,Phieu can thu mua nong san #CAN-2509-034 - Thu mua tieu den Cu Mgar 45kg
+2025-09-02,1400000,Phieu can thu mua nong san #CAN-2509-041 - Thu mua tieu kho 10kg ho nong dan
+2025-09-02,7200000,Phieu can thu mua nong san #CAN-2509-050 - Thu mua ca phe tuoi 750kg
+2025-09-02,6300000,Phieu can thu mua nong san #CAN-2509-055 - Thu mua tieu den Cu Mgar 45kg
+2025-09-06,5600000,Phieu can thu mua nong san #CAN-2509-039 - Thu mua tieu den phoi kho 40kg
+2025-09-06,5200000,Phieu can thu mua nong san #CAN-2509-054 - Thu mua ca phe nhan xo lo 55kg
+2025-09-06,2400000,Phieu can thu mua nong san #CAN-2509-059 - Thu mua ca phe nhan xo 25kg
+2025-09-07,8500000,Phieu can thu mua nong san #CAN-2509-033 - Thu mua ca phe tuoi 850kg
+2025-09-07,6200000,Phieu can thu mua nong san #CAN-2509-057 - Thu mua ca phe nhan xo Robusta 65kg
+2025-09-08,1400000,Phieu can thu mua nong san #CAN-2509-053 - Thu mua tieu kho 10kg ho nong dan
+2025-09-09,1400000,Phieu can thu mua nong san #CAN-2509-060 - Thu mua tieu kho 10kg ho nong dan
+2025-09-10,1400000,Phieu can thu mua nong san #CAN-2509-056 - Thu mua tieu kho 10kg ho nong dan
+2025-09-12,1400000,Phieu can thu mua nong san #CAN-2509-047 - Thu mua tieu kho 10kg ho nong dan
+2025-09-14,11500000,Phieu can thu mua nong san #CAN-2509-048 - Thu mua ca phe nhan xo lo 120kg
+2025-09-15,21000000,Phieu can thu mua nong san #CAN-2509-036 - Thu mua ca phe nhan xo lo 220kg
+2025-09-15,7200000,Phieu can thu mua nong san #CAN-2509-037 - Thu mua ca phe tuoi 750kg
+2025-09-15,2800000,Phieu can thu mua nong san #CAN-2509-052 - Thu mua ca phe tuoi 300kg
+2025-09-16,5500000,Phieu can thu mua nong san #CAN-2509-038 - Thu mua ca phe tuoi 550kg
+2025-09-16,7500000,Phieu can thu mua nong san #CAN-2509-040 - Thu mua tieu den hat chon 55kg
+2025-09-16,2500000,Phieu can thu mua nong san #CAN-2509-049 - Thu mua tieu den lo 18kg
+2025-09-18,3800000,Phieu can thu mua nong san #CAN-2509-031 - Thu mua ca phe tuoi 400kg
+2025-09-18,2400000,Phieu can thu mua nong san #CAN-2509-042 - Thu mua ca phe nhan xo 25kg
+2025-09-19,9500000,Phieu can thu mua nong san #CAN-2509-043 - Thu mua ca phe tuoi Cu Mgar 900kg
+2025-09-20,1800000,Phieu can thu mua nong san #CAN-2509-051 - Thu mua ca phe tuoi 200kg ho nong dan
+2025-09-21,14200000,Phieu can thu mua nong san #CAN-2509-045 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-09-22,2500000,Phieu can thu mua nong san #CAN-2509-046 - Thu mua tieu den lo 18kg
+2025-09-26,3500000,Phieu can thu mua nong san #CAN-2509-032 - Thu mua ca phe nhan xo Robusta 35kg
+2025-09-27,11500000,Phieu can thu mua nong san #CAN-2509-058 - Thu mua ca phe nhan xo lo 120kg
+2025-09-28,8200000,Phieu can thu mua nong san #CAN-2509-044 - Thu mua ca phe nhan xo lo 85kg
+2025-09-29,5600000,Phieu can thu mua nong san #CAN-2509-035 - Thu mua tieu den phoi kho 40kg
+2025-10-02,2800000,Phieu can thu mua nong san #CAN-2510-089 - Thu mua ca phe tuoi 300kg
+2025-10-04,21000000,Phieu can thu mua nong san #CAN-2510-062 - Thu mua ca phe nhan xo lo 220kg
+2025-10-04,3500000,Phieu can thu mua nong san #CAN-2510-070 - Thu mua ca phe nhan xo Robusta 35kg
+2025-10-04,11500000,Phieu can thu mua nong san #CAN-2510-083 - Thu mua ca phe nhan xo lo 120kg
+2025-10-04,14200000,Phieu can thu mua nong san #CAN-2510-085 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-10-05,14200000,Phieu can thu mua nong san #CAN-2510-075 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-10-07,9800000,Phieu can thu mua nong san #CAN-2510-077 - Thu mua tieu den lo 70kg
+2025-10-08,1800000,Phieu can thu mua nong san #CAN-2510-063 - Thu mua ca phe tuoi 200kg ho nong dan
+2025-10-09,14200000,Phieu can thu mua nong san #CAN-2510-068 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-10-09,2500000,Phieu can thu mua nong san #CAN-2510-080 - Thu mua tieu den lo 18kg
+2025-10-09,1400000,Phieu can thu mua nong san #CAN-2510-087 - Thu mua tieu kho 10kg ho nong dan
+2025-10-11,11500000,Phieu can thu mua nong san #CAN-2510-065 - Thu mua ca phe nhan xo lo 120kg
+2025-10-11,11500000,Phieu can thu mua nong san #CAN-2510-076 - Thu mua ca phe nhan xo lo 120kg
+2025-10-12,2800000,Phieu can thu mua nong san #CAN-2510-061 - Thu mua ca phe tuoi 300kg
+2025-10-12,6200000,Phieu can thu mua nong san #CAN-2510-082 - Thu mua ca phe nhan xo Robusta 65kg
+2025-10-13,4200000,Phieu can thu mua nong san #CAN-2510-067 - Thu mua tieu den hat lo 30kg
+2025-10-13,5200000,Phieu can thu mua nong san #CAN-2510-069 - Thu mua ca phe nhan xo lo 55kg
+2025-10-16,9800000,Phieu can thu mua nong san #CAN-2510-066 - Thu mua tieu den lo 70kg
+2025-10-19,1800000,Phieu can thu mua nong san #CAN-2510-074 - Thu mua ca phe tuoi 200kg ho nong dan
+2025-10-19,9800000,Phieu can thu mua nong san #CAN-2510-088 - Thu mua tieu den lo 70kg
+2025-10-24,14200000,Phieu can thu mua nong san #CAN-2510-064 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-10-24,2800000,Phieu can thu mua nong san #CAN-2510-081 - Thu mua ca phe tuoi 300kg
+2025-10-25,3800000,Phieu can thu mua nong san #CAN-2510-079 - Thu mua ca phe tuoi 400kg
+2025-10-25,8500000,Phieu can thu mua nong san #CAN-2510-084 - Thu mua ca phe tuoi 850kg
+2025-10-26,21000000,Phieu can thu mua nong san #CAN-2510-073 - Thu mua ca phe nhan xo lo 220kg
+2025-10-26,2400000,Phieu can thu mua nong san #CAN-2510-090 - Thu mua ca phe nhan xo 25kg
+2025-10-27,14200000,Phieu can thu mua nong san #CAN-2510-072 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-10-28,14200000,Phieu can thu mua nong san #CAN-2510-086 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-10-29,6300000,Phieu can thu mua nong san #CAN-2510-078 - Thu mua tieu den Cu Mgar 45kg
+2025-10-31,5500000,Phieu can thu mua nong san #CAN-2510-071 - Thu mua ca phe tuoi 550kg
+2025-11-01,5200000,Phieu can thu mua nong san #CAN-2511-091 - Thu mua ca phe nhan xo lo 55kg
+2025-11-02,6500000,Phieu can thu mua nong san #CAN-2511-113 - Thu mua ca phe tuoi Cu Mgar 650kg
+2025-11-03,6200000,Phieu can thu mua nong san #CAN-2511-103 - Thu mua ca phe nhan xo Robusta 65kg
+2025-11-03,6500000,Phieu can thu mua nong san #CAN-2511-117 - Thu mua ca phe tuoi Cu Mgar 650kg
+2025-11-04,2500000,Phieu can thu mua nong san #CAN-2511-092 - Thu mua tieu den lo 18kg
+2025-11-04,7200000,Phieu can thu mua nong san #CAN-2511-116 - Thu mua ca phe tuoi 750kg
+2025-11-04,7200000,Phieu can thu mua nong san #CAN-2511-118 - Thu mua ca phe nhan xo lo 75kg
+2025-11-05,2800000,Phieu can thu mua nong san #CAN-2511-097 - Thu mua ca phe tuoi 300kg
+2025-11-06,5500000,Phieu can thu mua nong san #CAN-2511-105 - Thu mua ca phe tuoi 550kg
+2025-11-10,2800000,Phieu can thu mua nong san #CAN-2511-098 - Thu mua ca phe tuoi 300kg
+2025-11-10,2500000,Phieu can thu mua nong san #CAN-2511-108 - Thu mua tieu den lo 18kg
+2025-11-10,3500000,Phieu can thu mua nong san #CAN-2511-112 - Thu mua ca phe nhan xo Robusta 35kg
+2025-11-11,5200000,Phieu can thu mua nong san #CAN-2511-107 - Thu mua ca phe nhan xo lo 55kg
+2025-11-11,1400000,Phieu can thu mua nong san #CAN-2511-119 - Thu mua tieu kho 10kg ho nong dan
+2025-11-12,4200000,Phieu can thu mua nong san #CAN-2511-094 - Thu mua tieu den hat lo 30kg
+2025-11-12,3500000,Phieu can thu mua nong san #CAN-2511-109 - Thu mua tieu den Dak Lak 25kg
+2025-11-13,1800000,Phieu can thu mua nong san #CAN-2511-095 - Thu mua ca phe tuoi 200kg ho nong dan
+2025-11-14,2500000,Phieu can thu mua nong san #CAN-2511-096 - Thu mua tieu den lo 18kg
+2025-11-14,14200000,Phieu can thu mua nong san #CAN-2511-101 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-11-14,8400000,Phieu can thu mua nong san #CAN-2511-114 - Thu mua tieu kho xao bao 60kg
+2025-11-16,7200000,Phieu can thu mua nong san #CAN-2511-099 - Thu mua ca phe nhan xo lo 75kg
+2025-11-16,2500000,Phieu can thu mua nong san #CAN-2511-106 - Thu mua tieu den lo 18kg
+2025-11-17,1800000,Phieu can thu mua nong san #CAN-2511-111 - Thu mua ca phe tuoi 200kg ho nong dan
+2025-11-20,21000000,Phieu can thu mua nong san #CAN-2511-110 - Thu mua ca phe nhan xo lo 220kg
+2025-11-22,6200000,Phieu can thu mua nong san #CAN-2511-093 - Thu mua ca phe nhan xo Robusta 65kg
+2025-11-22,5200000,Phieu can thu mua nong san #CAN-2511-120 - Thu mua ca phe nhan xo lo 55kg
+2025-11-25,14200000,Phieu can thu mua nong san #CAN-2511-100 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-11-26,11500000,Phieu can thu mua nong san #CAN-2511-115 - Thu mua ca phe nhan xo lo 120kg
+2025-11-27,14200000,Phieu can thu mua nong san #CAN-2511-102 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-11-30,9500000,Phieu can thu mua nong san #CAN-2511-104 - Thu mua ca phe tuoi Cu Mgar 900kg
+2025-12-02,11500000,Phieu can thu mua nong san #CAN-2512-140 - Thu mua ca phe nhan xo lo 120kg
+2025-12-03,11500000,Phieu can thu mua nong san #CAN-2512-136 - Thu mua ca phe nhan xo lo 120kg
+2025-12-03,4200000,Phieu can thu mua nong san #CAN-2512-144 - Thu mua ca phe nhan xo 45kg
+2025-12-03,11500000,Phieu can thu mua nong san #CAN-2512-146 - Thu mua ca phe nhan xo lo 120kg
+2025-12-04,1400000,Phieu can thu mua nong san #CAN-2512-125 - Thu mua tieu kho 10kg ho nong dan
+2025-12-04,7500000,Phieu can thu mua nong san #CAN-2512-126 - Thu mua tieu den hat chon 55kg
+2025-12-04,6500000,Phieu can thu mua nong san #CAN-2512-129 - Thu mua ca phe tuoi Cu Mgar 650kg
+2025-12-04,4200000,Phieu can thu mua nong san #CAN-2512-133 - Thu mua ca phe nhan xo 45kg
+2025-12-06,4800000,Phieu can thu mua nong san #CAN-2512-132 - Thu mua ca phe tuoi vung Cu Mgar 500kg
+2025-12-07,1400000,Phieu can thu mua nong san #CAN-2512-137 - Thu mua tieu kho 10kg ho nong dan
+2025-12-08,3500000,Phieu can thu mua nong san #CAN-2512-131 - Thu mua tieu den Dak Lak 25kg
+2025-12-08,2800000,Phieu can thu mua nong san #CAN-2512-139 - Thu mua ca phe tuoi 300kg
+2025-12-08,11500000,Phieu can thu mua nong san #CAN-2512-142 - Thu mua ca phe nhan xo lo 120kg
+2025-12-12,21000000,Phieu can thu mua nong san #CAN-2512-128 - Thu mua ca phe nhan xo lo 220kg
+2025-12-14,5200000,Phieu can thu mua nong san #CAN-2512-134 - Thu mua ca phe nhan xo lo 55kg
+2025-12-14,2800000,Phieu can thu mua nong san #CAN-2512-148 - Thu mua ca phe tuoi 300kg
+2025-12-18,3500000,Phieu can thu mua nong san #CAN-2512-143 - Thu mua tieu den Dak Lak 25kg
+2025-12-20,7200000,Phieu can thu mua nong san #CAN-2512-135 - Thu mua ca phe tuoi 750kg
+2025-12-21,5200000,Phieu can thu mua nong san #CAN-2512-149 - Thu mua ca phe nhan xo lo 55kg
+2025-12-22,1400000,Phieu can thu mua nong san #CAN-2512-138 - Thu mua tieu kho 10kg ho nong dan
+2025-12-23,11500000,Phieu can thu mua nong san #CAN-2512-123 - Thu mua ca phe nhan xo lo 120kg
+2025-12-24,14200000,Phieu can thu mua nong san #CAN-2512-124 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-12-24,4200000,Phieu can thu mua nong san #CAN-2512-141 - Thu mua tieu den hat lo 30kg
+2025-12-25,6200000,Phieu can thu mua nong san #CAN-2512-121 - Thu mua ca phe nhan xo Robusta 65kg
+2025-12-25,14200000,Phieu can thu mua nong san #CAN-2512-122 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2025-12-25,9200000,Phieu can thu mua nong san #CAN-2512-147 - Thu mua ca phe nhan xo Robusta 95kg
+2025-12-25,3500000,Phieu can thu mua nong san #CAN-2512-150 - Thu mua tieu den Dak Lak 25kg
+2025-12-27,3500000,Phieu can thu mua nong san #CAN-2512-127 - Thu mua tieu den Dak Lak 25kg
+2025-12-30,4200000,Phieu can thu mua nong san #CAN-2512-130 - Thu mua tieu den hat lo 30kg
+2025-12-30,3800000,Phieu can thu mua nong san #CAN-2512-145 - Thu mua ca phe tuoi 400kg
+2026-01-02,4200000,Phieu can thu mua nong san #CAN-2601-151 - Thu mua tieu den hat lo 30kg
+2026-01-02,2500000,Phieu can thu mua nong san #CAN-2601-172 - Thu mua tieu den lo 18kg
+2026-01-03,3500000,Phieu can thu mua nong san #CAN-2601-152 - Thu mua ca phe nhan xo Robusta 35kg
+2026-01-03,6500000,Phieu can thu mua nong san #CAN-2601-153 - Thu mua ca phe tuoi Cu Mgar 650kg
+2026-01-03,2400000,Phieu can thu mua nong san #CAN-2601-179 - Thu mua ca phe nhan xo 25kg
+2026-01-05,3800000,Phieu can thu mua nong san #CAN-2601-156 - Thu mua ca phe tuoi 400kg
+2026-01-05,4200000,Phieu can thu mua nong san #CAN-2601-174 - Thu mua tieu den hat lo 30kg
+2026-01-06,8400000,Phieu can thu mua nong san #CAN-2601-170 - Thu mua tieu kho xao bao 60kg
+2026-01-08,9500000,Phieu can thu mua nong san #CAN-2601-155 - Thu mua ca phe tuoi Cu Mgar 900kg
+2026-01-10,11500000,Phieu can thu mua nong san #CAN-2601-158 - Thu mua ca phe nhan xo lo 120kg
+2026-01-10,7500000,Phieu can thu mua nong san #CAN-2601-166 - Thu mua tieu den hat chon 55kg
+2026-01-10,8500000,Phieu can thu mua nong san #CAN-2601-169 - Thu mua ca phe tuoi 850kg
+2026-01-10,6300000,Phieu can thu mua nong san #CAN-2601-177 - Thu mua tieu den Cu Mgar 45kg
+2026-01-13,2400000,Phieu can thu mua nong san #CAN-2601-154 - Thu mua ca phe nhan xo 25kg
+2026-01-13,1800000,Phieu can thu mua nong san #CAN-2601-171 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-01-14,11500000,Phieu can thu mua nong san #CAN-2601-168 - Thu mua ca phe nhan xo lo 120kg
+2026-01-15,7200000,Phieu can thu mua nong san #CAN-2601-167 - Thu mua ca phe nhan xo lo 75kg
+2026-01-16,3500000,Phieu can thu mua nong san #CAN-2601-160 - Thu mua ca phe nhan xo Robusta 35kg
+2026-01-17,4800000,Phieu can thu mua nong san #CAN-2601-161 - Thu mua ca phe tuoi vung Cu Mgar 500kg
+2026-01-17,11500000,Phieu can thu mua nong san #CAN-2601-180 - Thu mua ca phe nhan xo lo 120kg
+2026-01-18,9200000,Phieu can thu mua nong san #CAN-2601-162 - Thu mua ca phe nhan xo Robusta 95kg
+2026-01-18,21000000,Phieu can thu mua nong san #CAN-2601-163 - Thu mua ca phe nhan xo lo 220kg
+2026-01-18,1400000,Phieu can thu mua nong san #CAN-2601-165 - Thu mua tieu kho 10kg ho nong dan
+2026-01-20,7200000,Phieu can thu mua nong san #CAN-2601-173 - Thu mua ca phe nhan xo lo 75kg
+2026-01-25,4200000,Phieu can thu mua nong san #CAN-2601-157 - Thu mua ca phe nhan xo 45kg
+2026-01-27,8200000,Phieu can thu mua nong san #CAN-2601-164 - Thu mua ca phe nhan xo lo 85kg
+2026-01-29,3800000,Phieu can thu mua nong san #CAN-2601-159 - Thu mua ca phe tuoi 400kg
+2026-01-29,3500000,Phieu can thu mua nong san #CAN-2601-176 - Thu mua tieu den Dak Lak 25kg
+2026-01-30,3500000,Phieu can thu mua nong san #CAN-2601-175 - Thu mua tieu den Dak Lak 25kg
+2026-01-30,14200000,Phieu can thu mua nong san #CAN-2601-178 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-02-01,9500000,Phieu can thu mua nong san #CAN-2602-189 - Thu mua ca phe tuoi Cu Mgar 900kg
+2026-02-01,3500000,Phieu can thu mua nong san #CAN-2602-210 - Thu mua tieu den Dak Lak 25kg
+2026-02-03,14200000,Phieu can thu mua nong san #CAN-2602-193 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-02-04,9200000,Phieu can thu mua nong san #CAN-2602-194 - Thu mua ca phe nhan xo Robusta 95kg
+2026-02-06,4200000,Phieu can thu mua nong san #CAN-2602-190 - Thu mua ca phe nhan xo 45kg
+2026-02-07,14200000,Phieu can thu mua nong san #CAN-2602-191 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-02-07,5200000,Phieu can thu mua nong san #CAN-2602-197 - Thu mua ca phe nhan xo lo 55kg
+2026-02-08,14200000,Phieu can thu mua nong san #CAN-2602-181 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-02-08,1800000,Phieu can thu mua nong san #CAN-2602-198 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-02-09,2500000,Phieu can thu mua nong san #CAN-2602-184 - Thu mua tieu den lo 18kg
+2026-02-09,4200000,Phieu can thu mua nong san #CAN-2602-203 - Thu mua ca phe nhan xo 45kg
+2026-02-09,3500000,Phieu can thu mua nong san #CAN-2602-208 - Thu mua tieu den Dak Lak 25kg
+2026-02-09,7500000,Phieu can thu mua nong san #CAN-2602-209 - Thu mua tieu den hat chon 55kg
+2026-02-13,11500000,Phieu can thu mua nong san #CAN-2602-206 - Thu mua ca phe nhan xo lo 120kg
+2026-02-14,6200000,Phieu can thu mua nong san #CAN-2602-188 - Thu mua ca phe nhan xo Robusta 65kg
+2026-02-15,4200000,Phieu can thu mua nong san #CAN-2602-186 - Thu mua ca phe nhan xo 45kg
+2026-02-16,9500000,Phieu can thu mua nong san #CAN-2602-196 - Thu mua ca phe tuoi Cu Mgar 900kg
+2026-02-17,2800000,Phieu can thu mua nong san #CAN-2602-199 - Thu mua ca phe tuoi 300kg
+2026-02-17,6200000,Phieu can thu mua nong san #CAN-2602-200 - Thu mua ca phe nhan xo Robusta 65kg
+2026-02-19,2800000,Phieu can thu mua nong san #CAN-2602-195 - Thu mua ca phe tuoi 300kg
+2026-02-19,14200000,Phieu can thu mua nong san #CAN-2602-202 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-02-20,4200000,Phieu can thu mua nong san #CAN-2602-204 - Thu mua tieu den hat lo 30kg
+2026-02-21,5200000,Phieu can thu mua nong san #CAN-2602-207 - Thu mua ca phe nhan xo lo 55kg
+2026-02-22,5600000,Phieu can thu mua nong san #CAN-2602-183 - Thu mua tieu den phoi kho 40kg
+2026-02-22,8200000,Phieu can thu mua nong san #CAN-2602-185 - Thu mua ca phe nhan xo lo 85kg
+2026-02-23,14200000,Phieu can thu mua nong san #CAN-2602-205 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-02-27,5200000,Phieu can thu mua nong san #CAN-2602-187 - Thu mua ca phe nhan xo lo 55kg
+2026-02-27,1400000,Phieu can thu mua nong san #CAN-2602-201 - Thu mua tieu kho 10kg ho nong dan
+2026-02-28,5200000,Phieu can thu mua nong san #CAN-2602-182 - Thu mua ca phe nhan xo lo 55kg
+2026-02-28,5200000,Phieu can thu mua nong san #CAN-2602-192 - Thu mua ca phe nhan xo lo 55kg
+2026-03-01,2500000,Phieu can thu mua nong san #CAN-2603-211 - Thu mua tieu den lo 18kg
+2026-03-01,6500000,Phieu can thu mua nong san #CAN-2603-227 - Thu mua ca phe tuoi Cu Mgar 650kg
+2026-03-02,3500000,Phieu can thu mua nong san #CAN-2603-221 - Thu mua tieu den Dak Lak 25kg
+2026-03-06,8400000,Phieu can thu mua nong san #CAN-2603-220 - Thu mua tieu kho xao bao 60kg
+2026-03-06,21000000,Phieu can thu mua nong san #CAN-2603-225 - Thu mua ca phe nhan xo lo 220kg
+2026-03-07,1400000,Phieu can thu mua nong san #CAN-2603-222 - Thu mua tieu kho 10kg ho nong dan
+2026-03-07,4200000,Phieu can thu mua nong san #CAN-2603-235 - Thu mua tieu den hat lo 30kg
+2026-03-08,2400000,Phieu can thu mua nong san #CAN-2603-223 - Thu mua ca phe nhan xo 25kg
+2026-03-09,11500000,Phieu can thu mua nong san #CAN-2603-219 - Thu mua ca phe nhan xo lo 120kg
+2026-03-11,1400000,Phieu can thu mua nong san #CAN-2603-237 - Thu mua tieu kho 10kg ho nong dan
+2026-03-12,4200000,Phieu can thu mua nong san #CAN-2603-213 - Thu mua tieu den hat lo 30kg
+2026-03-12,8200000,Phieu can thu mua nong san #CAN-2603-233 - Thu mua ca phe nhan xo lo 85kg
+2026-03-13,3500000,Phieu can thu mua nong san #CAN-2603-229 - Thu mua ca phe nhan xo Robusta 35kg
+2026-03-13,4200000,Phieu can thu mua nong san #CAN-2603-238 - Thu mua ca phe nhan xo 45kg
+2026-03-14,3800000,Phieu can thu mua nong san #CAN-2603-216 - Thu mua ca phe tuoi 400kg
+2026-03-16,5500000,Phieu can thu mua nong san #CAN-2603-217 - Thu mua ca phe tuoi 550kg
+2026-03-16,8500000,Phieu can thu mua nong san #CAN-2603-228 - Thu mua ca phe tuoi 850kg
+2026-03-16,2500000,Phieu can thu mua nong san #CAN-2603-230 - Thu mua tieu den lo 18kg
+2026-03-18,7200000,Phieu can thu mua nong san #CAN-2603-215 - Thu mua ca phe nhan xo lo 75kg
+2026-03-18,21000000,Phieu can thu mua nong san #CAN-2603-232 - Thu mua ca phe nhan xo lo 220kg
+2026-03-21,2500000,Phieu can thu mua nong san #CAN-2603-240 - Thu mua tieu den lo 18kg
+2026-03-22,4200000,Phieu can thu mua nong san #CAN-2603-226 - Thu mua tieu den hat lo 30kg
+2026-03-23,1400000,Phieu can thu mua nong san #CAN-2603-214 - Thu mua tieu kho 10kg ho nong dan
+2026-03-23,3800000,Phieu can thu mua nong san #CAN-2603-218 - Thu mua ca phe tuoi 400kg
+2026-03-23,1800000,Phieu can thu mua nong san #CAN-2603-239 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-03-27,1800000,Phieu can thu mua nong san #CAN-2603-224 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-03-27,4800000,Phieu can thu mua nong san #CAN-2603-234 - Thu mua ca phe tuoi vung Cu Mgar 500kg
+2026-03-28,1800000,Phieu can thu mua nong san #CAN-2603-231 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-03-28,14200000,Phieu can thu mua nong san #CAN-2603-236 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-03-30,14200000,Phieu can thu mua nong san #CAN-2603-212 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-04-03,6500000,Phieu can thu mua nong san #CAN-2604-242 - Thu mua ca phe tuoi Cu Mgar 650kg
+2026-04-04,5600000,Phieu can thu mua nong san #CAN-2604-251 - Thu mua tieu den phoi kho 40kg
+2026-04-04,6500000,Phieu can thu mua nong san #CAN-2604-269 - Thu mua ca phe tuoi Cu Mgar 650kg
+2026-04-05,2800000,Phieu can thu mua nong san #CAN-2604-244 - Thu mua ca phe tuoi 300kg
+2026-04-05,2400000,Phieu can thu mua nong san #CAN-2604-252 - Thu mua ca phe nhan xo 25kg
+2026-04-08,4200000,Phieu can thu mua nong san #CAN-2604-263 - Thu mua tieu den hat lo 30kg
+2026-04-08,2800000,Phieu can thu mua nong san #CAN-2604-266 - Thu mua ca phe tuoi 300kg
+2026-04-11,3800000,Phieu can thu mua nong san #CAN-2604-254 - Thu mua ca phe tuoi 400kg
+2026-04-11,4200000,Phieu can thu mua nong san #CAN-2604-258 - Thu mua tieu den hat lo 30kg
+2026-04-12,4800000,Phieu can thu mua nong san #CAN-2604-241 - Thu mua ca phe tuoi vung Cu Mgar 500kg
+2026-04-12,11500000,Phieu can thu mua nong san #CAN-2604-249 - Thu mua ca phe nhan xo lo 120kg
+2026-04-13,4200000,Phieu can thu mua nong san #CAN-2604-256 - Thu mua tieu den hat lo 30kg
+2026-04-13,3500000,Phieu can thu mua nong san #CAN-2604-267 - Thu mua tieu den Dak Lak 25kg
+2026-04-14,11500000,Phieu can thu mua nong san #CAN-2604-247 - Thu mua ca phe nhan xo lo 120kg
+2026-04-14,4200000,Phieu can thu mua nong san #CAN-2604-261 - Thu mua tieu den hat lo 30kg
+2026-04-15,3500000,Phieu can thu mua nong san #CAN-2604-270 - Thu mua ca phe nhan xo Robusta 35kg
+2026-04-16,5200000,Phieu can thu mua nong san #CAN-2604-248 - Thu mua ca phe nhan xo lo 55kg
+2026-04-16,2800000,Phieu can thu mua nong san #CAN-2604-255 - Thu mua ca phe tuoi 300kg
+2026-04-18,4200000,Phieu can thu mua nong san #CAN-2604-246 - Thu mua ca phe nhan xo 45kg
+2026-04-18,8200000,Phieu can thu mua nong san #CAN-2604-250 - Thu mua ca phe nhan xo lo 85kg
+2026-04-19,1800000,Phieu can thu mua nong san #CAN-2604-243 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-04-19,5600000,Phieu can thu mua nong san #CAN-2604-268 - Thu mua tieu den phoi kho 40kg
+2026-04-20,6200000,Phieu can thu mua nong san #CAN-2604-259 - Thu mua ca phe nhan xo Robusta 65kg
+2026-04-21,11500000,Phieu can thu mua nong san #CAN-2604-260 - Thu mua ca phe nhan xo lo 120kg
+2026-04-21,2800000,Phieu can thu mua nong san #CAN-2604-265 - Thu mua ca phe tuoi 300kg
+2026-04-23,3500000,Phieu can thu mua nong san #CAN-2604-253 - Thu mua tieu den Dak Lak 25kg
+2026-04-23,1400000,Phieu can thu mua nong san #CAN-2604-262 - Thu mua tieu kho 10kg ho nong dan
+2026-04-25,9200000,Phieu can thu mua nong san #CAN-2604-257 - Thu mua ca phe nhan xo Robusta 95kg
+2026-04-29,2800000,Phieu can thu mua nong san #CAN-2604-245 - Thu mua ca phe tuoi 300kg
+2026-04-29,2400000,Phieu can thu mua nong san #CAN-2604-264 - Thu mua ca phe nhan xo 25kg
+2026-05-01,3500000,Phieu can thu mua nong san #CAN-2605-275 - Thu mua tieu den Dak Lak 25kg
+2026-05-03,3500000,Phieu can thu mua nong san #CAN-2605-284 - Thu mua ca phe nhan xo Robusta 35kg
+2026-05-03,21000000,Phieu can thu mua nong san #CAN-2605-300 - Thu mua ca phe nhan xo lo 220kg
+2026-05-04,1400000,Phieu can thu mua nong san #CAN-2605-272 - Thu mua tieu kho 10kg ho nong dan
+2026-05-07,1400000,Phieu can thu mua nong san #CAN-2605-296 - Thu mua tieu kho 10kg ho nong dan
+2026-05-09,6200000,Phieu can thu mua nong san #CAN-2605-279 - Thu mua ca phe nhan xo Robusta 65kg
+2026-05-09,2800000,Phieu can thu mua nong san #CAN-2605-281 - Thu mua ca phe tuoi 300kg
+2026-05-10,3800000,Phieu can thu mua nong san #CAN-2605-290 - Thu mua ca phe tuoi 400kg
+2026-05-12,7500000,Phieu can thu mua nong san #CAN-2605-277 - Thu mua tieu den hat chon 55kg
+2026-05-12,4200000,Phieu can thu mua nong san #CAN-2605-297 - Thu mua tieu den hat lo 30kg
+2026-05-13,2500000,Phieu can thu mua nong san #CAN-2605-298 - Thu mua tieu den lo 18kg
+2026-05-14,4200000,Phieu can thu mua nong san #CAN-2605-280 - Thu mua ca phe nhan xo 45kg
+2026-05-14,2800000,Phieu can thu mua nong san #CAN-2605-285 - Thu mua ca phe tuoi 300kg
+2026-05-14,1400000,Phieu can thu mua nong san #CAN-2605-289 - Thu mua tieu kho 10kg ho nong dan
+2026-05-14,1400000,Phieu can thu mua nong san #CAN-2605-294 - Thu mua tieu kho 10kg ho nong dan
+2026-05-16,5200000,Phieu can thu mua nong san #CAN-2605-271 - Thu mua ca phe nhan xo lo 55kg
+2026-05-16,2800000,Phieu can thu mua nong san #CAN-2605-282 - Thu mua ca phe tuoi 300kg
+2026-05-16,8500000,Phieu can thu mua nong san #CAN-2605-283 - Thu mua ca phe tuoi 850kg
+2026-05-17,2500000,Phieu can thu mua nong san #CAN-2605-299 - Thu mua tieu den lo 18kg
+2026-05-18,8400000,Phieu can thu mua nong san #CAN-2605-291 - Thu mua tieu kho xao bao 60kg
+2026-05-19,3500000,Phieu can thu mua nong san #CAN-2605-276 - Thu mua ca phe nhan xo Robusta 35kg
+2026-05-20,1400000,Phieu can thu mua nong san #CAN-2605-273 - Thu mua tieu kho 10kg ho nong dan
+2026-05-21,8200000,Phieu can thu mua nong san #CAN-2605-288 - Thu mua ca phe nhan xo lo 85kg
+2026-05-21,2500000,Phieu can thu mua nong san #CAN-2605-292 - Thu mua tieu den lo 18kg
+2026-05-22,11500000,Phieu can thu mua nong san #CAN-2605-286 - Thu mua ca phe nhan xo lo 120kg
+2026-05-24,11500000,Phieu can thu mua nong san #CAN-2605-274 - Thu mua ca phe nhan xo lo 120kg
+2026-05-24,9800000,Phieu can thu mua nong san #CAN-2605-287 - Thu mua tieu den lo 70kg
+2026-05-24,1800000,Phieu can thu mua nong san #CAN-2605-293 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-05-27,4800000,Phieu can thu mua nong san #CAN-2605-295 - Thu mua ca phe tuoi vung Cu Mgar 500kg
+2026-05-30,9800000,Phieu can thu mua nong san #CAN-2605-278 - Thu mua tieu den lo 70kg
+2026-06-01,14200000,Phieu can thu mua nong san #CAN-2606-307 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-06-03,3800000,Phieu can thu mua nong san #CAN-2606-324 - Thu mua ca phe tuoi 400kg
+2026-06-04,8400000,Phieu can thu mua nong san #CAN-2606-315 - Thu mua tieu kho xao bao 60kg
+2026-06-06,11500000,Phieu can thu mua nong san #CAN-2606-302 - Thu mua ca phe nhan xo lo 120kg
+2026-06-06,9800000,Phieu can thu mua nong san #CAN-2606-311 - Thu mua tieu den lo 70kg
+2026-06-06,3500000,Phieu can thu mua nong san #CAN-2606-318 - Thu mua tieu den Dak Lak 25kg
+2026-06-07,7200000,Phieu can thu mua nong san #CAN-2606-308 - Thu mua ca phe nhan xo lo 75kg
+2026-06-09,2400000,Phieu can thu mua nong san #CAN-2606-320 - Thu mua ca phe nhan xo 25kg
+2026-06-11,14200000,Phieu can thu mua nong san #CAN-2606-326 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-06-12,14200000,Phieu can thu mua nong san #CAN-2606-330 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-06-13,1800000,Phieu can thu mua nong san #CAN-2606-328 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-06-14,4800000,Phieu can thu mua nong san #CAN-2606-310 - Thu mua ca phe tuoi vung Cu Mgar 500kg
+2026-06-16,4200000,Phieu can thu mua nong san #CAN-2606-314 - Thu mua ca phe nhan xo 45kg
+2026-06-16,11500000,Phieu can thu mua nong san #CAN-2606-322 - Thu mua ca phe nhan xo lo 120kg
+2026-06-18,6300000,Phieu can thu mua nong san #CAN-2606-319 - Thu mua tieu den Cu Mgar 45kg
+2026-06-19,1400000,Phieu can thu mua nong san #CAN-2606-304 - Thu mua tieu kho 10kg ho nong dan
+2026-06-19,14200000,Phieu can thu mua nong san #CAN-2606-312 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-06-19,21000000,Phieu can thu mua nong san #CAN-2606-317 - Thu mua ca phe nhan xo lo 220kg
+2026-06-20,7500000,Phieu can thu mua nong san #CAN-2606-301 - Thu mua tieu den hat chon 55kg
+2026-06-21,14200000,Phieu can thu mua nong san #CAN-2606-306 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-06-21,1800000,Phieu can thu mua nong san #CAN-2606-316 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-06-22,5200000,Phieu can thu mua nong san #CAN-2606-327 - Thu mua ca phe nhan xo lo 55kg
+2026-06-22,1400000,Phieu can thu mua nong san #CAN-2606-329 - Thu mua tieu kho 10kg ho nong dan
+2026-06-23,3500000,Phieu can thu mua nong san #CAN-2606-323 - Thu mua ca phe nhan xo Robusta 35kg
+2026-06-26,4200000,Phieu can thu mua nong san #CAN-2606-309 - Thu mua tieu den hat lo 30kg
+2026-06-27,11500000,Phieu can thu mua nong san #CAN-2606-325 - Thu mua ca phe nhan xo lo 120kg
+2026-06-28,7200000,Phieu can thu mua nong san #CAN-2606-303 - Thu mua ca phe tuoi 750kg
+2026-06-28,5600000,Phieu can thu mua nong san #CAN-2606-313 - Thu mua tieu den phoi kho 40kg
+2026-06-29,14200000,Phieu can thu mua nong san #CAN-2606-321 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-06-30,8200000,Phieu can thu mua nong san #CAN-2606-305 - Thu mua ca phe nhan xo lo 85kg
+2026-07-01,21000000,Phieu can thu mua nong san #CAN-2607-355 - Thu mua ca phe nhan xo lo 220kg
+2026-07-02,3500000,Phieu can thu mua nong san #CAN-2607-345 - Thu mua tieu den Dak Lak 25kg
+2026-07-04,3800000,Phieu can thu mua nong san #CAN-2607-358 - Thu mua ca phe tuoi 400kg
+2026-07-05,1800000,Phieu can thu mua nong san #CAN-2607-338 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-07-06,3500000,Phieu can thu mua nong san #CAN-2607-337 - Thu mua ca phe nhan xo Robusta 35kg
+2026-07-06,2400000,Phieu can thu mua nong san #CAN-2607-349 - Thu mua ca phe nhan xo 25kg
+2026-07-09,1800000,Phieu can thu mua nong san #CAN-2607-360 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-07-10,21000000,Phieu can thu mua nong san #CAN-2607-340 - Thu mua ca phe nhan xo lo 220kg
+2026-07-10,2400000,Phieu can thu mua nong san #CAN-2607-346 - Thu mua ca phe nhan xo 25kg
+2026-07-11,1800000,Phieu can thu mua nong san #CAN-2607-339 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-07-11,3500000,Phieu can thu mua nong san #CAN-2607-342 - Thu mua tieu den Dak Lak 25kg
+2026-07-11,7500000,Phieu can thu mua nong san #CAN-2607-347 - Thu mua tieu den hat chon 55kg
+2026-07-12,1800000,Phieu can thu mua nong san #CAN-2607-332 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-07-12,1800000,Phieu can thu mua nong san #CAN-2607-334 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-07-12,14200000,Phieu can thu mua nong san #CAN-2607-344 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-07-15,11500000,Phieu can thu mua nong san #CAN-2607-335 - Thu mua ca phe nhan xo lo 120kg
+2026-07-16,14200000,Phieu can thu mua nong san #CAN-2607-350 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-07-16,3500000,Phieu can thu mua nong san #CAN-2607-354 - Thu mua ca phe nhan xo Robusta 35kg
+2026-07-17,6200000,Phieu can thu mua nong san #CAN-2607-341 - Thu mua ca phe nhan xo Robusta 65kg
+2026-07-17,1800000,Phieu can thu mua nong san #CAN-2607-351 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-07-19,14200000,Phieu can thu mua nong san #CAN-2607-343 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-07-19,11500000,Phieu can thu mua nong san #CAN-2607-357 - Thu mua ca phe nhan xo lo 120kg
+2026-07-20,5600000,Phieu can thu mua nong san #CAN-2607-331 - Thu mua tieu den phoi kho 40kg
+2026-07-22,14200000,Phieu can thu mua nong san #CAN-2607-359 - Thu mua ca phe tuoi 1.5 tan ho ong Ba
+2026-07-24,2500000,Phieu can thu mua nong san #CAN-2607-348 - Thu mua tieu den lo 18kg
+2026-07-25,3500000,Phieu can thu mua nong san #CAN-2607-352 - Thu mua tieu den Dak Lak 25kg
+2026-07-28,11500000,Phieu can thu mua nong san #CAN-2607-336 - Thu mua ca phe nhan xo lo 120kg
+2026-07-28,1800000,Phieu can thu mua nong san #CAN-2607-353 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-07-30,1800000,Phieu can thu mua nong san #CAN-2607-333 - Thu mua ca phe tuoi 200kg ho nong dan
+2026-07-30,3500000,Phieu can thu mua nong san #CAN-2607-356 - Thu mua tieu den Dak Lak 25kg

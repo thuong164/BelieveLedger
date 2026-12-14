@@ -1,0 +1,63 @@
+# =============================================================================
+# BelieveLedger — Dependabot: tự cập nhật dependencies + GitHub Actions
+#
+# - github-actions: cập nhật version actions (bù cho việc pin theo tag,
+#   xem nhận xét trong ci.yml/cd.yml về SHA pinning)
+# - npm (frontend) + pip (backend): cập nhật dependencies
+# =============================================================================
+
+version: 2
+updates:
+  # GitHub Actions (hằng tuần) — quan trọng cho bảo mật supply chain
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '09:00'
+      timezone: Asia/Ho_Chi_Minh
+    commit-message:
+      prefix: 'ci(deps)'
+    labels:
+      - dependencies
+      - ci
+    groups:                     # gom mọi action update vào 1 PR/tuần
+      actions:
+        patterns:
+          - '*'
+
+  # Frontend — npm (pnpm lockfile được Dependabot hỗ trợ)
+  - package-ecosystem: npm
+    directory: /frontend
+    schedule:
+      interval: weekly
+      day: monday
+      time: '09:00'
+      timezone: Asia/Ho_Chi_Minh
+    commit-message:
+      prefix: 'feat(deps)'
+    labels:
+      - dependencies
+    groups:
+      npm-production:
+        dependency-type: production
+      npm-development:
+        dependency-type: development
+
+  # Backend — pip
+  - package-ecosystem: pip
+    directory: /backend
+    schedule:
+      interval: weekly
+      day: monday
+      time: '09:00'
+      timezone: Asia/Ho_Chi_Minh
+    commit-message:
+      prefix: 'fix(deps)'
+    labels:
+      - dependencies
+    groups:
+      pip-runtime:
+        dependency-type: production
+      pip-development:
+        dependency-type: development

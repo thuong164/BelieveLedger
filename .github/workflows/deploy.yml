@@ -1,0 +1,150 @@
+# =============================================================================
+# BelieveLedger — Deploy workflow (chuẩn 2026, Google Cloud Run + Vercel)
+#
+# Cơ chế deploy:
+#   1. Push tag v*         → Tự động deploy toàn bộ (Backend Cloud Run -> Frontend Vercel)
+#   2. workflow_dispatch   → Chọn linh hoạt:
+#      - component: 'all'      → Deploy Backend Cloud Run rồi chain URL sang Frontend Vercel
+#      - component: 'frontend' → Chỉ deploy Frontend lên Vercel (~30s, dùng fallback URL)
+#      - component: 'backend'  → Chỉ deploy Backend lên Google Cloud Run
+#
+# Supply-chain 2026: Harden-Runner egress audit, pin action full SHA.
+# =============================================================================
+name: Deploy
+
+on:
+  push:
+    tags: ['v*']          # deploy production khi push tag vX.Y.Z
+  workflow_dispatch:      # deploy thủ công chọn lọc qua UI/CLI
+    inputs:
+      component:
+        description: 'Thành phần cần deploy (all | frontend | backend)'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - 'all'
+          - 'frontend'
+          - 'backend'
+      environment:
+        description: 'Môi trường deploy'
+        required: false
+        default: 'demo'
+        type: choice
+        options: [demo, production]
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions: read-all      # least-privilege mặc định
+
+jobs:
+  # ── 1. Deploy Backend → Google Cloud Run (chạy khi deploy backend hoặc all) ───
+  deploy-backend:
+    name: Deploy Backend (Google Cloud Run)
+    if: ${{ github.event_name == 'push' || github.event.inputs.component == 'all' || github.event.inputs.component == 'backend' }}
+    runs-on: ubuntu-latest
+    environment: demo
+    permissions:
+      contents: read
+      id-token: write
+    outputs:
+      backend_url: ${{ steps.deploy.outputs.url }}
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1  # v2.21.1
+        with:
+          egress-policy: audit
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093  # v3.0.0
+        with:
+          credentials_json: ${{ secrets.GCP_SA_KEY }}
+
+      - name: Deploy backend container to Cloud Run
+        id: deploy
+        uses: google-github-actions/deploy-cloudrun@2028e2d7d30a78c6910e0632e48dd561b064884d  # v3.0.1
+        with:
+          service: ${{ vars.GCP_SERVICE_NAME || 'believeledger-backend' }}
+          region: ${{ vars.GCP_REGION || 'asia-southeast1' }}
+          source: ./backend
+          env_vars: |-
+            DATABASE_URL=${{ secrets.SUPABASE_DATABASE_URL }}
+            JWT_SECRET_KEY=${{ secrets.JWT_SECRET_KEY }}
+            CORS_ORIGINS=${{ vars.CORS_ORIGINS || 'https://believeledger-demo.vercel.app https://frontend-three-snowy-51.vercel.app' }}
+            DEBUG=false
+            SEED_DEMO_DATA=true
+          flags: '--allow-unauthenticated --memory=1Gi --cpu=1 --min-instances=0 --max-instances=2 --timeout=300s'
+
+      - name: Verify backend health
+        env:
+          BACKEND_URL: ${{ steps.deploy.outputs.url }}
+        run: |
+          echo "Waiting for Cloud Run backend startup at: ${BACKEND_URL}"
+          for i in $(seq 1 12); do
+            if curl -fsS "${BACKEND_URL}/health" >/dev/null 2>&1; then
+              echo "✅ Backend health OK: ${BACKEND_URL}/health"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "❌ Backend health check timed out (vui lòng kiểm tra logs Cloud Run)."
+          exit 1
+
+  # ── 2. Deploy Frontend → Vercel (chạy sau backend để nhận dynamic URL, hoặc độc lập) ──
+  deploy-frontend:
+    name: Deploy Frontend (Vercel)
+    needs: [deploy-backend]
+    if: ${{ always() && (github.event_name == 'push' || github.event.inputs.component == 'all' || github.event.inputs.component == 'frontend') && (needs.deploy-backend.result == 'success' || needs.deploy-backend.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1  # v2.21.1
+        with:
+          egress-policy: audit
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413  # v6.1.0
+        with:
+          version: 9
+          run_install: false
+
+      - name: Setup Node + Vercel CLI
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020  # v7.0.0
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+
+      - name: Install Vercel CLI
+        run: npm i -g vercel@^59
+
+      - name: Deploy frontend to Vercel
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          BACKEND_URL: ${{ needs.deploy-backend.outputs.backend_url }}
+          FALLBACK_API_URL: ${{ vars.FRONTEND_API_URL }}
+        working-directory: frontend
+        run: |
+          if [ -n "$BACKEND_URL" ]; then
+            CLEAN_BACKEND_URL="${BACKEND_URL%/}"
+            RESOLVED_API_URL="${CLEAN_BACKEND_URL}/api/v1"
+          else
+            CLEAN_FALLBACK_URL="${FALLBACK_API_URL%/}"
+            RESOLVED_API_URL="$CLEAN_FALLBACK_URL"
+          fi
+          echo "Target API URL for Frontend: $RESOLVED_API_URL"
+
+          vercel pull --yes --environment production --token "$VERCEL_TOKEN"
+          echo "VITE_API_URL=$RESOLVED_API_URL" >> .vercel/.env.production.local
+          vercel build --prod --token "$VERCEL_TOKEN"
+          vercel deploy --prebuilt --prod --yes --token "$VERCEL_TOKEN"

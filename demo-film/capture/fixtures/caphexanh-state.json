@@ -1,0 +1,224 @@
+{
+  "user": {
+    "id": 101,
+    "email": "demo-hkd@believeledger.vn",
+    "full_name": "Chị Lan",
+    "role": "hkd",
+    "business_name": "Hộ KD Cà Phê Xanh",
+    "tax_code": "8123456789",
+    "industry": "F&B - Cà phê",
+    "industry_group": "3",
+    "region": "TP.HCM"
+  },
+  "token": "demo-film-jwt-caphexanh",
+  "cashFlow": {
+    "total_revenue": 1956000000,
+    "total_expense": 2694000000,
+    "net_cash_flow": -738000000,
+    "transaction_count": 128,
+    "monthly_breakdown": {
+      "2026-01": { "revenue": 140000000, "expense": 210000000 },
+      "2026-02": { "revenue": 155000000, "expense": 220000000 },
+      "2026-03": { "revenue": 168000000, "expense": 235000000 },
+      "2026-04": { "revenue": 172000000, "expense": 240000000 },
+      "2026-05": { "revenue": 180000000, "expense": 255000000 },
+      "2026-06": { "revenue": 190000000, "expense": 280000000 },
+      "2026-07": { "revenue": 175000000, "expense": 265000000 },
+      "2026-08": { "revenue": 188000000, "expense": 270000000 },
+      "2026-09": { "revenue": 198000000, "expense": 289000000 },
+      "2026-10": { "revenue": 130000000, "expense": 140000000 },
+      "2026-11": { "revenue": 130000000, "expense": 145000000 },
+      "2026-12": { "revenue": 130000000, "expense": 145000000 }
+    }
+  },
+  "trust": {
+    "overall_score": 0.88,
+    "status": "Đã xác minh",
+    "metrics": {
+      "revenue": { "score": 0.9, "status": "Đã xác minh", "verified_coverage": 90 },
+      "expense": { "score": 0.85, "status": "Một phần", "verified_coverage": 85 },
+      "cashflow": { "score": 0.88, "status": "Đã xác minh", "verified_coverage": 88 }
+    },
+    "benford": { "pass": true, "retail_exempt": true, "p_value": 0.42 },
+    "tiers": {
+      "tier_1a_bank": 0.9,
+      "tier_1b_invoice": 1.0,
+      "tier_2_pos": 0.85
+    },
+    "sha256": "a7f3c91e2b84d05f6e1a9c8b7d4e3f2109876543210fedcba9876543210abcdef"
+  },
+  "transactions": [
+    {
+      "id": 9001,
+      "transaction_date": "2026-09-18",
+      "amount": -5000000,
+      "description": "5.000.000 đ - tra tien com me gui - Momo",
+      "source": "bank_statement",
+      "category": "expense",
+      "auto_classified": true,
+      "trust_score": 0.65,
+      "is_anomaly": true
+    },
+    {
+      "id": 9002,
+      "transaction_date": "2026-09-17",
+      "amount": 12500000,
+      "description": "Doanh thu POS KiotViet - Quầy 01",
+      "source": "pos",
+      "category": "revenue",
+      "auto_classified": true,
+      "trust_score": 0.92,
+      "is_anomaly": false
+    },
+    {
+      "id": 9003,
+      "transaction_date": "2026-09-16",
+      "amount": 8400000,
+      "description": "Shopee - Đơn #SPX-77821",
+      "source": "ecommerce",
+      "category": "revenue",
+      "auto_classified": true,
+      "trust_score": 0.9,
+      "is_anomaly": false
+    },
+    {
+      "id": 9004,
+      "transaction_date": "2026-09-15",
+      "amount": -182000000,
+      "description": "Nhập hạt cà phê - Hộ Nông Sản Tây Nguyên (HĐĐT XML)",
+      "source": "invoice",
+      "category": "expense",
+      "auto_classified": true,
+      "trust_score": 0.98,
+      "is_anomaly": false
+    },
+    {
+      "id": 9005,
+      "transaction_date": "2026-09-14",
+      "amount": 22000000,
+      "description": "Sao kê VCB - Quẹt thẻ tại quán",
+      "source": "bank_statement",
+      "category": "revenue",
+      "auto_classified": true,
+      "trust_score": 0.95,
+      "is_anomaly": false
+    }
+  ],
+  "xai": {
+    "9001": {
+      "transaction_id": 9001,
+      "confidence": 0.942,
+      "predicted_category": "personal_transfer",
+      "explanation": "Giao dịch nội bộ cá nhân - Phát hiện từ khóa sinh hoạt gia đình, không đính kèm mã hóa đơn thuế GTGT",
+      "matched_rules": ["FAMILY_KEYWORD", "NO_TAX_INVOICE"],
+      "suggested_action": "reclassify_equity"
+    }
+  },
+  "s1a": {
+    "period": "2026-Q2",
+    "annual_revenue": 1956000000,
+    "threshold": 1000000000,
+    "exceeds_threshold": true,
+    "rows": []
+  },
+  "s2a": {
+    "period": "2026-Q2",
+    "annual_revenue": 1956000000,
+    "exceeds_threshold": true,
+    "industry_group": 3,
+    "industry_label": "Nhóm 3 - F&B",
+    "estimated_tax": {
+      "tax_gtgt": 58680000,
+      "tax_tncn": 29340000,
+      "total_tax": 88020000,
+      "rate_gtgt": 0.03,
+      "rate_tncn": 0.015
+    },
+    "merkle_root": "b1c2d3e4f5a697887766554433221100ffeeddccbbaa99887766554433221100"
+  },
+  "passport": {
+    "id": 501,
+    "passport_code": "BL-PASSPORT-2026-CAPHE",
+    "created_at": "2026-09-20T08:00:00+07:00",
+    "generated_at": "2026-09-20T08:00:00+07:00",
+    "financial_health_score": 30,
+    "financial_health": 30,
+    "trust_score": 0.88,
+    "tax_readiness_score": 72,
+    "repayment_capacity": 0.78,
+    "safe_credit_limit": 100000000,
+    "fcfds": 8500000,
+    "net_cash_flow_monthly": -61500000,
+    "family_living_allowance": 12000000,
+    "economic_region": 1,
+    "seasonal_haircut": 0.15,
+    "circuit_breaker_triggered": false,
+    "transaction_count": 128,
+    "sha256_hash": "a7f3c91e2b84d05f6e1a9c8b7d4e3f2109876543210fedcba9876543210abcdef",
+    "cash_flow_summary": {
+      "total_revenue": 1956000000,
+      "total_expense": 2694000000,
+      "net_cash_flow": -738000000,
+      "transaction_count": 128
+    },
+    "indicators": {
+      "revenue_stability": { "score": 28, "reason_codes": ["SEASONAL_STOCK"] },
+      "liquidity": { "score": 22, "reason_codes": ["NEG_CASH_FLOW"] },
+      "business_efficiency": { "score": 35, "reason_codes": ["SUPPLY_CHAIN_LINK"] },
+      "financial_discipline": { "score": 40, "reason_codes": ["HITL_CLEAN"] },
+      "data_quality": { "score": 88, "reason_codes": ["TIER_1A_1B"] }
+    },
+    "reason_details": [
+      {
+        "code": "SEASONAL_STOCK",
+        "title": "Nhập trữ hạt cà phê mùa vụ từ Hộ Nông Sản Tây Nguyên",
+        "advice": "Dòng tiền âm phản ánh tồn kho nguyên liệu có hóa đơn XML hợp lệ, không phải thua lỗ vận hành.",
+        "type": "adverse"
+      }
+    ]
+  },
+  "health": {
+    "score": 30,
+    "grade": "D",
+    "pillars": {
+      "revenue_stability": 28,
+      "liquidity": 22,
+      "business_efficiency": 35,
+      "financial_discipline": 40,
+      "data_quality": 88
+    }
+  },
+  "stress": {
+    "baselineRevenue": 1956000000,
+    "baselineNetCashFlow": -738000000,
+    "scenarios": {
+      "-10": { "dscr": 1.05, "label": "Sốc nhẹ" },
+      "-25": { "dscr": 0.78, "label": "Sốc vừa", "recommendation": "Đề xuất gói vay tuần hoàn 100 triệu có kiểm soát hạn mức giải ngân từng đợt" },
+      "-40": { "dscr": 0.55, "label": "Sốc nặng" }
+    }
+  },
+  "partners": [
+    {
+      "id": 11,
+      "type": "bank",
+      "name": "Vietcombank - Khối KHDN Vừa & Nhỏ",
+      "contact_email": "sme@vietcombank.com.vn",
+      "code": "VCB"
+    },
+    {
+      "id": 12,
+      "type": "bank",
+      "name": "BIDV - Tài trợ chuỗi cung ứng",
+      "contact_email": "scf@bidv.com.vn",
+      "code": "BIDV"
+    },
+    {
+      "id": 21,
+      "type": "tax",
+      "name": "Cục Thuế TP.HCM",
+      "contact_email": "hcm@gdt.gov.vn",
+      "code": "TAX"
+    }
+  ],
+  "consents": []
+}

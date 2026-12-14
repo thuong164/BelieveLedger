@@ -1,0 +1,20 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: database-isolation-policy
+  namespace: believeledger
+spec:
+  podSelector:
+    matchLabels:
+      app: postgres-database
+  policyTypes:
+    - Ingress
+  ingress:
+    # Chỉ cho phép kết nối từ Backend Pods trong cùng namespace
+    - from:
+        - podSelector:
+            matchLabels:
+              app: believeledger-backend
+      ports:
+        - protocol: TCP
+          port: 5432

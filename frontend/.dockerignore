@@ -1,0 +1,9 @@
+# Không copy node_modules / dist / secrets vào image
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.env
+.env.*
+!.env.example
+*.local

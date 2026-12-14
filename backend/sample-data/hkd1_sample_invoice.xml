@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HDon xmlns="http://laphoadon.gdt.gov.vn/2020/09/invoices/v1">
+  <DLHDon Id="data">
+    <TTChung>
+      <PBan>2.0.0</PBan>
+      <THDon>Hóa đơn giá trị gia tăng</THDon>
+      <KHMSHDon>1</KHMSHDon>
+      <KHHDon>C26TAA</KHHDon>
+      <SHDon>0001234</SHDon>
+      <NLap>2026-07-20</NLap>
+      <DVTTe>VND</DVTTe>
+      <MCCQT>0031234567826C26TAA0001234</MCCQT>
+    </TTChung>
+    <NDHDon>
+      <NBan>
+        <Ten>HỘ KINH DOANH CÀ PHÊ XANH</Ten>
+        <MST>0312345678</MST>
+        <DChi>123 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh</DChi>
+        <SDThoai>0908123456</SDThoai>
+        <DCTDTu>contact@caphexanh.vn</DCTDTu>
+      </NBan>
+      <NMua>
+        <Ten>CÔNG TY TNHH VIỆT NAM</Ten>
+        <MST>0309876543</MST>
+        <DChi>456 Lê Duẩn, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh</DChi>
+      </NMua>
+      <DSHHang>
+        <HHDVu>
+          <STT>1</STT>
+          <THHDVu>Cà phê Robusta Đắk Lắk hạt rang mộc loại 1</THHDVu>
+          <DVTinh>Kg</DVTinh>
+          <SLuong>100</SLuong>
+          <DGia>150000</DGia>
+          <Tien>15000000</Tien>
+          <TSuat>8%</TSuat>
+        </HHDVu>
+      </DSHHang>
+      <TTTChung>
+        <TgTCThue>15000000</TgTCThue>
+        <TgTThue>1200000</TgTThue>
+        <TgTTTBSo>16200000</TgTTTBSo>
+        <TgTTTBChu>Mười sáu triệu hai trăm nghìn đồng chẵn</TgTTTBChu>
+      </TTTChung>
+    </NDHDon>
+  </DLHDon>
+  <DSCKS>
+    <NBan>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <SignedInfo>
+          <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+          <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+          <Reference URI="#data">
+            <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+            <DigestValue>dGhpcyBpcyBhIHZhbGlkIHNoYTI1NiBkaWdlc3QgZm9yIHRlc3Rpbmc=</DigestValue>
+          </Reference>
+        </SignedInfo>
+        <SignatureValue>MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz8qF2gR678901234567890123456789012345678901234567890abcdefghijklmnopqrstuvwxyz1234567890</SignatureValue>
+        <KeyInfo>
+          <X509Data>
+            <X509Certificate>MIIEczCCA1ugAwIBAgIUZ5f/2kMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz8qF2gR678901234567890123456789012345678901234567890</X509Certificate>
+            <X509SubjectName>CN=HỘ KINH DOANH CÀ PHÊ XANH, O=BelieveLedger CA, C=VN</X509SubjectName>
+          </X509Data>
+        </KeyInfo>
+      </Signature>
+    </NBan>
+  </DSCKS>
+</HDon>

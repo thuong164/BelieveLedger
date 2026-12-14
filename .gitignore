@@ -1,0 +1,111 @@
+# =============================================================================
+# BelieveLedger - Comprehensive Git Ignore Rules (Gold Standard)
+# =============================================================================
+
+# ── 1. Secrets, Credentials & Environment Files ──────────────────────────────
+# NEVER commit real .env or certificate files containing credentials
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+!.env.*.example
+!*.env.sample
+!.env.*.sample
+*.pem
+*.key
+*.cert
+*.pfx
+*.p12
+
+# ── 2. Logs, Traces & Diagnostic Dumps ───────────────────────────────────────
+*.log
+**/.logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── 3. Python (FastAPI Backend) ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.hypothesis/
+
+# ── 4. Node.js & React (Frontend) ────────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+.turbo/
+.eslintcache
+*.tsbuildinfo
+*.local
+
+# ── 5. Database, Local Storage & Mock Objects ────────────────────────────────
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+storage/
+backend/storage/
+infra/**/data/
+pgdata/
+minio_data/
+
+# ── 6. Operating System & Editor Metadata ─────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.diff
+*.patch
+*diff.txt
+/scripts/*
+!/scripts/git_hooks/
+!/scripts/setup_git_hooks.py
+/scratch/
+scratch/
+temp_*
+*.scratch.*
+
+# ── 7. AI Agents & Custom Tooling ────────────────────────────────────────────
+.agents/*
+!.agents/skills/
+!.agents/rules/
+.codegraph/
+.codegraph*
+.gemini/
+.antigravity/
+
+# ── 8. Cloud & Local Staging Artifacts ───────────────────────────────────────
+.artifacts/
+supabase/.temp/
+.supabase/
+PROJECT.md

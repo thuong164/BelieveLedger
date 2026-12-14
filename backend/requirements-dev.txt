@@ -1,0 +1,15 @@
+# =============================================================================
+# BelieveLedger - Dev/Test dependencies (KHÔNG cài vào production image)
+#
+# Dùng cùng requirements.txt:
+#   pip install -r requirements.txt -r requirements-dev.txt
+#
+#   - pytest + pytest-asyncio: 31 test suites (tests/), asyncio_mode = auto
+#     (xem pytest.ini)
+#   - aiosqlite: test chạy trên SQLite in-memory (conftest.py) - không cần
+#     Postgres cho unit tests, nhanh và cô lập
+# =============================================================================
+pytest==9.1.1
+pytest-asyncio==1.4.0
+aiosqlite==0.22.1
+pytest-cov==7.1.0

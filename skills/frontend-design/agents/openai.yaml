@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Design"
+  short_description: "Thiết kế UI web đẹp, có cá tính"
+  default_prompt: "Use $frontend-design to design a polished, responsive interface for this product."

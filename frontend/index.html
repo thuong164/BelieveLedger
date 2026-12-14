@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="canonical" href="https://believeledger.vn/" />
+    <!-- CSP cơ bản - nginx thêm headers đầy đủ ở production (xem nginx.conf) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https: http://localhost:8000 http://localhost:5173 ws: wss:; base-uri 'self'; form-action 'self'" />
+    <meta name="description" content="BelieveLedger - Hộ chiếu tín dụng và sổ kế toán số dành cho hộ kinh doanh theo Thông tư 152/2025/TT-BTC." />
+    <title>BelieveLedger - Hộ chiếu tín dụng cho hộ kinh doanh</title>
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://believeledger.vn/" />
+    <meta property="og:title" content="BelieveLedger - Hộ chiếu tín dụng cho hộ kinh doanh" />
+    <meta property="og:description" content="Nền tảng hộ chiếu tín dụng và sổ kế toán số cho hộ kinh doanh theo Thông tư 152/2025/TT-BTC." />
+    <meta property="og:site_name" content="BelieveLedger" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:image" content="https://believeledger.vn/og-image.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://believeledger.vn/" />
+    <meta name="twitter:title" content="BelieveLedger - Hộ chiếu tín dụng cho hộ kinh doanh" />
+    <meta name="twitter:description" content="Nền tảng hộ chiếu tín dụng và sổ kế toán số cho hộ kinh doanh theo Thông tư 152/2025/TT-BTC." />
+    <meta name="twitter:image" content="https://believeledger.vn/og-image.png" />
+
+    <!-- Structured Data: Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "BelieveLedger",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "description": "Nền tảng hộ chiếu tín dụng và sổ kế toán số cho hộ kinh doanh Việt Nam",
+          "url": "https://believeledger.vn"
+        },
+        {
+          "@type": "FinancialProduct",
+          "name": "Hộ chiếu tín dụng HKD",
+          "description": "Hồ sơ thẩm định tín dụng số hóa đa nguồn tuân thủ Thông tư 152/2025/TT-BTC và Luật Các TCTD 2024",
+          "provider": {
+            "@type": "Organization",
+            "name": "BelieveLedger"
+          }
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

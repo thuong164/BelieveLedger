@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HDon xmlns="http://laphoadon.gdt.gov.vn/2020/09/invoices/v1">
+  <DLHDon Id="data">
+    <TTChung>
+      <PBan>2.0.0</PBan>
+      <THDon>Hóa đơn giá trị gia tăng</THDon>
+      <KHMSHDon>1</KHMSHDon>
+      <KHHDon>C26TDK</KHHDon>
+      <SHDon>0002345</SHDon>
+      <NLap>2026-07-22</NLap>
+      <DVTTe>VND</DVTTe>
+      <MCCQT>00600123456726C26TDK0002345</MCCQT>
+    </TTChung>
+    <NDHDon>
+      <NBan>
+        <Ten>HỘ KINH DOANH NÔNG SẢN TÂY NGUYÊN</Ten>
+        <MST>6001234567</MST>
+        <DChi>88 Hùng Vương, Thị trấn Quảng Phú, Huyện Cư M'gar, Tỉnh Đắk Lắk</DChi>
+      </NBan>
+      <NMua>
+        <Ten>CÔNG TY CP XUẤT NHẬP KHẨU NÔNG SẢN SIMEXCO ĐẮK LẮK</Ten>
+        <MST>6000187654</MST>
+        <DChi>23 Ngô Quyền, Phường Thắng Lợi, TP. Buôn Ma Thuột, Tỉnh Đắk Lắk</DChi>
+      </NMua>
+      <DSHHang>
+        <HHDVu>
+          <STT>1</STT>
+          <THHDVu>Cà phê Robusta nhân xô Đắk Lắk loại 1 (5 tấn)</THHDVu>
+          <DVTinh>Kg</DVTinh>
+          <SLuong>5000</SLuong>
+          <DGia>96000</DGia>
+          <Tien>480000000</Tien>
+        </HHDVu>
+      </DSHHang>
+      <TTTChung>
+        <TgTCThue>480000000</TgTCThue>
+        <TgTThue>0</TgTThue>
+        <TgTTTBSo>480000000</TgTTTBSo>
+        <TgTTTBChu>Bốn trăm tám mươi triệu đồng chẵn</TgTTTBChu>
+      </TTTChung>
+    </NDHDon>
+  </DLHDon>
+  <DSCKS>
+    <NBan>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <SignedInfo>
+          <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+          <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+          <Reference URI="#data">
+            <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+            <DigestValue>dGhpcyBpcyBhIHZhbGlkIHNoYTI1NiBkaWdlc3QgZm9yIHRlc3Rpbmc=</DigestValue>
+          </Reference>
+        </SignedInfo>
+        <SignatureValue>MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz8qF2gR678901234567890123456789012345678901234567890abcdefghijklmnopqrstuvwxyz1234567890</SignatureValue>
+        <KeyInfo>
+          <X509Data>
+            <X509Certificate>MIIEczCCA1ugAwIBAgIUZ5f/2kMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz8qF2gR678901234567890123456789012345678901234567890</X509Certificate>
+            <X509SubjectName>CN=HỘ KINH DOANH NÔNG SẢN TÂY NGUYÊN, O=BelieveLedger CA, C=VN</X509SubjectName>
+          </X509Data>
+        </KeyInfo>
+      </Signature>
+    </NBan>
+  </DSCKS>
+</HDon>

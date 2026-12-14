@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HDon xmlns="http://laphoadon.gdt.gov.vn/2020/09/invoices/v1">
+  <DLHDon Id="data">
+    <TTChung>
+      <PBan>2.0.0</PBan>
+      <THDon>Hóa đơn giá trị gia tăng</THDon>
+      <KHMSHDon>1</KHMSHDon>
+      <KHHDon>C26THN</KHHDon>
+      <SHDon>0003456</SHDon>
+      <NLap>2026-07-25</NLap>
+      <DVTTe>VND</DVTTe>
+      <MCCQT>00010987654326C26THN0003456</MCCQT>
+    </TTChung>
+    <NDHDon>
+      <NBan>
+        <Ten>HỘ KINH DOANH THỜI TRANG HÀ THÀNH</Ten>
+        <MST>0109876543</MST>
+        <DChi>156 Cầu Giấy, Phường Quan Hoa, Quận Cầu Giấy, TP. Hà Nội</DChi>
+      </NBan>
+      <NMua>
+        <Ten>TRƯỜNG LIÊN CẤP QUỐC TẾ THĂNG LONG</Ten>
+        <MST>0107651234</MST>
+        <DChi>78 Nguyễn Chí Thanh, Quận Đống Đa, TP. Hà Nội</DChi>
+      </NMua>
+      <DSHHang>
+        <HHDVu>
+          <STT>1</STT>
+          <THHDVu>Đồng phục học sinh mùa thu đông (200 bộ)</THHDVu>
+          <DVTinh>Bộ</DVTinh>
+          <SLuong>200</SLuong>
+          <DGia>475000</DGia>
+          <Tien>95000000</Tien>
+          <TSuat>8%</TSuat>
+        </HHDVu>
+      </DSHHang>
+      <TTTChung>
+        <TgTCThue>95000000</TgTCThue>
+        <TgTThue>7600000</TgTThue>
+        <TgTTTBSo>102600000</TgTTTBSo>
+        <TgTTTBChu>Một trăm lẻ hai triệu sáu trăm nghìn đồng chẵn</TgTTTBChu>
+      </TTTChung>
+    </NDHDon>
+  </DLHDon>
+  <DSCKS>
+    <NBan>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <SignedInfo>
+          <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+          <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+          <Reference URI="#data">
+            <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+            <DigestValue>dGhpcyBpcyBhIHZhbGlkIHNoYTI1NiBkaWdlc3QgZm9yIHRlc3Rpbmc=</DigestValue>
+          </Reference>
+        </SignedInfo>
+        <SignatureValue>MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz8qF2gR678901234567890123456789012345678901234567890abcdefghijklmnopqrstuvwxyz1234567890</SignatureValue>
+        <KeyInfo>
+          <X509Data>
+            <X509Certificate>MIIEczCCA1ugAwIBAgIUZ5f/2kMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz8qF2gR678901234567890123456789012345678901234567890</X509Certificate>
+            <X509SubjectName>CN=HỘ KINH DOANH THỜI TRANG HÀ THÀNH, O=BelieveLedger CA, C=VN</X509SubjectName>
+          </X509Data>
+        </KeyInfo>
+      </Signature>
+    </NBan>
+  </DSCKS>
+</HDon>

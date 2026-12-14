@@ -1,0 +1,82 @@
+# =============================================================================
+# BelieveLedger — CodeQL Analysis (GitHub Code Scanning)
+#
+# Quét mã nguồn (JavaScript/TypeScript + Python) tìm lỗ hổng bảo mật.
+# Chạy trên: push main, PR vào main, và mỗi thứ Hai hằng tuần.
+#
+# DevSecOps:
+#   - Harden-Runner (bước đầu, egress audit) — phát hiện action bất thường
+#   - permissions tối thiểu: security-events:write + contents/actions:read
+#   - Action pin full SHA (immutable) — phòng supply chain attack
+#
+# Kết quả hiển thị tại: repo → Security → Code scanning
+#
+# ⚠️ TẠM TẮT (disabled) — xem dòng `if: false` bên dưới.
+# Lý do: repo chưa bật Code scanning → workflow fail với lỗi
+#   "Code scanning is not enabled for this repository".
+# Cần quyền admin của repo để bật (Settings → Code security → Code scanning).
+#
+# CÁCH BẬT LẠI:
+#   1. Chủ repo bật Code scanning tại:
+#      https://github.com/HappyDuckCoder/BelieveLedger/settings/security_analysis
+#      (Set up → CodeQL → Default → Enable CodeQL)
+#   2. Trong file này, đổi `if: false` ở job `analyze` thành
+#      `if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
+#          (github.event_name == 'push' && github.ref == 'refs/heads/main') ||
+#          github.event_name == 'pull_request'` (hoặc xoá hẳn dòng `if:`)
+# =============================================================================
+
+name: CodeQL
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '0 9 * * 1'      # 09:00 thứ Hai (Asia/Ho_Chi_Minh)
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  actions: read
+  contents: read
+  security-events: write    # chỉ cần để upload kết quả scan
+
+jobs:
+  analyze:
+    name: CodeQL (${{ matrix.language }})
+    # TẠM TẮT: repo chưa bật Code scanning (thiếu quyền admin).
+    # Bật lại theo hướng dẫn ở header file — đổi thành `if: true` hoặc xoá dòng.
+    if: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        language: ['javascript-typescript', 'python']
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1 # v2.21.1
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@1c5b675653bb5c22dbe9b12b556ec555138e09fd # v4.38.1
+        with:
+          languages: ${{ matrix.language }}
+          # Bỏ qua build phức tạp — dùng database mặc định của CodeQL
+          # (quét cả workflow YAML nếu bật thêm 'actions' language)
+
+      - name: Autobuild
+        uses: github/codeql-action/autobuild@1c5b675653bb5c22dbe9b12b556ec555138e09fd # v4.38.1
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@1c5b675653bb5c22dbe9b12b556ec555138e09fd # v4.38.1
+        with:
+          category: '/language:${{ matrix.language }}'

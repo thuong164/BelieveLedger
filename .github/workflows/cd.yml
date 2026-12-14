@@ -1,0 +1,235 @@
+# =============================================================================
+# BelieveLedger — CD (publish) — chạy khi push main / tag v* / workflow_dispatch
+#
+# Mục đích: BUILD + SCAN + PUSH image lên GHCR.
+#
+# ── DevSecOps (2026) ─────────────────────────────────────────────────────────
+# 1. Harden-Runner ở MỌI job (bước đầu tiên).
+#    - build-and-push: egress-policy: audit (phát hiện bất thường)
+#    - security-scan : egress-policy: BLOCK + allowlist → kể cả nếu action bị
+#      chiếm quyền, mã độc KHÔNG THỂ gọi về C2 để đánh cắp dữ liệu.
+# 2. SUPPLY CHAIN: trivy-action@v0.35.0 — BẮT BUỘC.
+#    Sự cố GHSA-69fq-xp46-6x23 (19/03/2026): kẻ tấn công force-push 76/77 tag
+#    của aquasecurity/trivy-action thành mã độc đánh cắp credentials
+#    (dumps process memory, quét SSH keys/.env/AWS/k8s tokens...).
+#    TẤT CẢ tag trước 0.35.0 đều bị ảnh hưởng. Chỉ v0.35.0 an toàn — được
+#    GitHub immutable releases bảo vệ (tag KHÔNG THỂ bị force-push).
+# 3. provenance: true + sbom: true trên build-push → attestation nguồn gốc
+#    image (SLSA) + SBOM đi kèm — chuẩn vàng chống supply chain 2026.
+# 4. permissions tối thiểu theo từng job:
+#    - build-and-push: contents:read + packages:write (chỉ job này đẩy image)
+#    - security-scan : contents:read + packages:read + security-events:write
+# 5. cancel-in-progress: false → không hủy deploy đang chạy giữa chừng.
+# 6. upload-sarif có continue-on-error (repo chưa bật Code scanning) +
+#    fallback: SARIF lưu thành artifact — xem lại khi Author bật Code scanning.
+#
+# LƯU Ý: pin action bằng full SHA là chuẩn vàng (tag mềm dễ bị di dời).
+# Dùng Dependabot (dependabot.yml) để cập nhật action tự động.
+# =============================================================================
+
+name: CD
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - '.gitignore'
+  workflow_dispatch:    # cho phép deploy thủ công (vd: demo theo tag/release)
+
+# Không hủy run đang chạy (deploy đang tiến hành thì cho chạy xong)
+concurrency:
+  group: cd-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  # ── 1. Build & push images ─────────────────────────────────────────────────
+  build-and-push:
+    name: Build & push GHCR
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write          # chỉ job này mới có quyền đẩy image
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1 # v2.21.1
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069  # v4.4.1
+
+      - name: Login to GHCR
+        uses: docker/login-action@dbcb813823bdd20940b903addbd779551569679f  # v4.6.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      # ── Backend ─────────────────────────────────────────────────────────────
+      - name: Metadata (backend)
+        id: meta-backend
+        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302  # v6.2.0
+        with:
+          images: ghcr.io/${{ github.repository }}-backend
+          tags: |
+            type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
+            type=sha,prefix=sha-,format=long
+            type=semver,pattern={{version}}
+
+      - name: Build & push backend
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
+        with:
+          context: backend
+          target: prod
+          push: true
+          tags: ${{ steps.meta-backend.outputs.tags }}
+          labels: ${{ steps.meta-backend.outputs.labels }}
+          provenance: true    # attestation nguồn gốc image (supply chain)
+          sbom: true          # kèm SBOM (Software Bill of Materials)
+          cache-from: type=gha,scope=believeledger-backend
+          cache-to: type=gha,mode=max,scope=believeledger-backend
+
+      # ── Frontend ────────────────────────────────────────────────────────────
+      - name: Metadata (frontend)
+        id: meta-frontend
+        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302  # v6.2.0
+        with:
+          images: ghcr.io/${{ github.repository }}-frontend
+          tags: |
+            type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
+            type=sha,prefix=sha-,format=long
+            type=semver,pattern={{version}}
+
+      - name: Build & push frontend
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
+        with:
+          context: frontend
+          target: prod
+          build-args: |
+            VITE_API_URL=/api/v1
+          push: true
+          tags: ${{ steps.meta-frontend.outputs.tags }}
+          labels: ${{ steps.meta-frontend.outputs.labels }}
+          provenance: true    # attestation nguồn gốc image (supply chain)
+          sbom: true          # kèm SBOM (Software Bill of Materials)
+          cache-from: type=gha,scope=believeledger-frontend
+          cache-to: type=gha,mode=max,scope=believeledger-frontend
+
+  # ── 2. Quét bảo mật image (chạy sau khi push) ──────────────────────────────
+  #    egress BLOCK + allowlist → phòng chống exfiltration kể cả khi action lạ
+  security-scan:
+    name: Image vulnerability scan
+    needs: build-and-push
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: read           # pull image từ GHCR
+      security-events: write   # upload SARIF lên Code Scanning
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1 # v2.21.1
+        with:
+          egress-policy: block
+          allowed-endpoints: |
+            github.com:443
+            api.github.com:443
+            objects.githubusercontent.com:443
+            codeload.github.com:443
+            ghcr.io:443
+      - name: Login to GHCR
+        uses: docker/login-action@dbcb813823bdd20940b903addbd779551569679f  # v4.6.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      # ⚠️ GHCR yêu cầu image name CHỮ THƯỜNG. github.repository = "Owner/Repo"
+      #    có thể chứa chữ hoa (vd: HappyDuckCoder/SoTinAI) → trivy không parse
+      #    được reference. Normalize lowercase tại đây.
+      - name: Normalize GHCR repo (lowercase)
+        id: ghcr
+        run: echo "image_base=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_OUTPUT"
+
+      # ⚠️ v0.35.0 là version an toàn DUY NHẤT (immutable release) sau sự cố
+      #    GHSA-69fq-xp46-6x23. KHÔNG downgrade xuống tag cũ.
+      # ── GATE: fail nếu có CRITICAL (table format → exit-code hoạt động đúng) ──
+      - name: Gate CRITICAL (backend)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25  # v0.36.0
+        with:
+          image-ref: ${{ steps.ghcr.outputs.image_base }}-backend:sha-${{ github.sha }}
+          format: table
+          severity: CRITICAL
+          exit-code: '1'       # fail build nếu có CRITICAL
+          ignore-unfixed: true
+          scanners: vuln
+
+      - name: Gate CRITICAL (frontend)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25  # v0.36.0
+        with:
+          image-ref: ${{ steps.ghcr.outputs.image_base }}-frontend:sha-${{ github.sha }}
+          format: table
+          severity: CRITICAL
+          exit-code: '1'
+          ignore-unfixed: true
+          scanners: vuln
+
+      # ── REPORT: SARIF cho Code Scanning (format sarif luôn chứa mọi severity,
+      #    exit-code: 0 → không gate ở đây, chỉ xuất báo cáo) ─────────────────
+      #    if: always(): chạy kể cả khi gate fail (vẫn cần report để fix)
+      - name: SARIF report (backend)
+        if: always()
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25  # v0.36.0
+        with:
+          image-ref: ${{ steps.ghcr.outputs.image_base }}-backend:sha-${{ github.sha }}
+          format: sarif
+          output: trivy-backend.sarif
+          exit-code: '0'
+          ignore-unfixed: true
+          scanners: vuln
+
+      - name: SARIF report (frontend)
+        if: always()
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25  # v0.36.0
+        with:
+          image-ref: ${{ steps.ghcr.outputs.image_base }}-frontend:sha-${{ github.sha }}
+          format: sarif
+          output: trivy-frontend.sarif
+          exit-code: '0'
+          ignore-unfixed: true
+          scanners: vuln
+
+      # ⚠️ Repo chưa bật Code scanning → upload-sarif sẽ fail (cần admin).
+      #    continue-on-error: SARIF vẫn được lưu thành artifact bên dưới.
+      #    Khi Author bật Code scanning, đổi thành if: always() là đủ.
+      - name: Upload SARIF (backend) to Code Scanning
+        if: always()
+        continue-on-error: true
+        uses: github/codeql-action/upload-sarif@1c5b675653bb5c22dbe9b12b556ec555138e09fd  # v4.38.1
+        with:
+          sarif_file: trivy-backend.sarif
+
+      - name: Upload SARIF artifact (backend)
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+        with:
+          name: trivy-backend.sarif
+          path: trivy-backend.sarif
+          if-no-files-found: error
+
+      - name: Upload SARIF (frontend) to Code Scanning
+        if: always()
+        continue-on-error: true
+        uses: github/codeql-action/upload-sarif@1c5b675653bb5c22dbe9b12b556ec555138e09fd  # v4.38.1
+        with:
+          sarif_file: trivy-frontend.sarif
+
+      - name: Upload SARIF artifact (frontend)
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+        with:
+          name: trivy-frontend.sarif
+          path: trivy-frontend.sarif
+          if-no-files-found: error

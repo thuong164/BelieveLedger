@@ -1,0 +1,41 @@
+{
+  "name": "demo-film",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Code-to-Film autonomous capture and Remotion cinema-grade rendering pipeline for HKD Portal",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "remotion bundle remotion/index.ts out/bundle",
+    "typecheck": "tsc --noEmit",
+    "test:capture": "playwright test capture/hkd-scenario.spec.ts --config=playwright.config.ts",
+    "test:capture:bank": "playwright test capture/bank-scenario.spec.ts --config=playwright.config.ts",
+    "test:capture:tax": "playwright test capture/tax-scenario.spec.ts --config=playwright.config.ts",
+    "record": "tsx scripts/record.ts",
+    "produce:all": "tsx scripts/produce-all.ts",
+    "studio": "remotion studio remotion/index.ts",
+    "render": "remotion render remotion/index.ts HkdCinemaDemo out/believeledger-hkd-demo-1080p60.mp4",
+    "render:nvenc": "remotion render remotion/index.ts HkdCinemaDemo out/believeledger-hkd-demo-1080p60.mp4 --codec=h264 --hardware-acceleration=required --gl=angle --concurrency=6 --videoBitrate=50M",
+    "transcode": "ffmpeg -y -i out/raw-capture.webm -r 60 -vsync cfr -c:v libx264 -pix_fmt yuv420p out/raw-cfr-60fps.mp4",
+    "install:browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.485",
+    "@remotion/paths": "^4.0.485",
+    "@remotion/transitions": "^4.0.485",
+    "playwright": "^1.59.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "remotion": "^4.0.485"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.0",
+    "@types/node": "^22.13.1",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "tsx": "^4.20.5",
+    "typescript": "~7.0.2"
+  }
+}

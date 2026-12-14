@@ -1,0 +1,13 @@
+[run]
+source = app
+omit =
+    app/seed.py
+    app/migrations.py
+    app/main.py
+    app/database.py
+    app/logging_config.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if TYPE_CHECKING:

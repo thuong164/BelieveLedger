@@ -1,0 +1,361 @@
+transaction_date,amount,description
+2025-08-05,40000,KiotViet - Ban hang le tai quay #POS-2508-0007 - Nuoc cam ep nguyen chat
+2025-08-05,35000,KiotViet - Ban hang le tai quay #POS-2508-0008 - Banh mi pate cha lua
+2025-08-05,950000,KiotViet - Ban hang le tai quay #POS-2508-0025 - Hop qua hat Arabica cao cap
+2025-08-07,340000,KiotViet - Ban hang le tai quay #POS-2508-0024 - Bill hop van phong 8 ly
+2025-08-09,32000,KiotViet - Ban hang le tai quay #POS-2508-0015 - Ca phe sua da Sai Gon
+2025-08-09,45000,KiotViet - Ban hang le tai quay #POS-2508-0021 - Cold brew cam sa
+2025-08-11,35000,KiotViet - Ban hang le tai quay #POS-2508-0006 - Bac xiu da
+2025-08-12,25000,KiotViet - Ban hang le tai quay #POS-2508-0030 - Ca phe den da
+2025-08-14,25000,KiotViet - Ban hang le tai quay #POS-2508-0009 - Ca phe den da
+2025-08-15,35000,KiotViet - Ban hang le tai quay #POS-2508-0010 - Banh mi pate cha lua
+2025-08-16,245000,KiotViet - Ban hang le tai quay #POS-2508-0004 - Bill tiec sinh nhat 6 nguoi
+2025-08-17,55000,KiotViet - Ban hang le tai quay #POS-2508-0005 - Capuchino nong
+2025-08-17,95000,KiotViet - Ban hang le tai quay #POS-2508-0022 - Phin nhom cao cap kem goi hat 250g
+2025-08-17,850000,KiotViet - Ban hang le tai quay #POS-2508-0028 - Combo hop qua tet ca phe
+2025-08-20,780000,KiotViet - Ban hang le tai quay #POS-2508-0017 - Combo tasting 3 vi cold brew
+2025-08-20,168000,KiotViet - Ban hang le tai quay #POS-2508-0026 - Bill ban nhom 4 nguoi
+2025-08-21,22000,KiotViet - Ban hang le tai quay #POS-2508-0001 - Nuoc ep dua hau
+2025-08-21,245000,KiotViet - Ban hang le tai quay #POS-2508-0002 - Bill tiec sinh nhat 6 nguoi
+2025-08-22,85000,KiotViet - Ban hang le tai quay #POS-2508-0020 - Binh Cold Brew mang ve 500ml
+2025-08-23,15000,KiotViet - Ban hang le tai quay #POS-2508-0003 - Tra tac mat ong
+2025-08-23,62000,KiotViet - Ban hang le tai quay #POS-2508-0016 - Combo 2 ca phe + banh ngot
+2025-08-23,550000,KiotViet - Ban hang le tai quay #POS-2508-0023 - Binh giu nhiet logo Ca Phe Xanh
+2025-08-24,245000,KiotViet - Ban hang le tai quay #POS-2508-0029 - Bill tiec sinh nhat 6 nguoi
+2025-08-25,72000,KiotViet - Ban hang le tai quay #POS-2508-0012 - Tra sua tran chau size L
+2025-08-25,82000,KiotViet - Ban hang le tai quay #POS-2508-0014 - Ca phe u lanh bot bien
+2025-08-29,245000,KiotViet - Ban hang le tai quay #POS-2508-0027 - Bill tiec sinh nhat 6 nguoi
+2025-08-30,680000,KiotViet - Ban hang le tai quay #POS-2508-0011 - Bao bi 2kg hat ca phe bieu tang
+2025-08-30,340000,KiotViet - Ban hang le tai quay #POS-2508-0018 - Bill hop van phong 8 ly
+2025-08-31,1250000,KiotViet - Ban hang le tai quay #POS-2508-0013 - Quyet toan ca sang POS
+2025-08-31,1850000,KiotViet - Ban hang le tai quay #POS-2508-0019 - Quyet toan ca chieu POS
+2025-09-02,340000,KiotViet - Ban hang le tai quay #POS-2509-0042 - Bill hop van phong 8 ly
+2025-09-02,28000,KiotViet - Ban hang le tai quay #POS-2509-0058 - Banh croissant bo Phap
+2025-09-03,95000,KiotViet - Ban hang le tai quay #POS-2509-0033 - Phin nhom cao cap kem goi hat 250g
+2025-09-03,18000,KiotViet - Ban hang le tai quay #POS-2509-0036 - Ca phe sua nong
+2025-09-04,28000,KiotViet - Ban hang le tai quay #POS-2509-0044 - Banh croissant bo Phap
+2025-09-05,45000,KiotViet - Ban hang le tai quay #POS-2509-0031 - Cold brew cam sa
+2025-09-05,1250000,KiotViet - Ban hang le tai quay #POS-2509-0054 - Quyet toan ca sang POS
+2025-09-06,18000,KiotViet - Ban hang le tai quay #POS-2509-0057 - Ca phe sua nong
+2025-09-11,35000,KiotViet - Ban hang le tai quay #POS-2509-0045 - Banh mi pate cha lua
+2025-09-13,168000,KiotViet - Ban hang le tai quay #POS-2509-0043 - Bill ban nhom 4 nguoi
+2025-09-13,25000,KiotViet - Ban hang le tai quay #POS-2509-0048 - Ca phe den da
+2025-09-14,62000,KiotViet - Ban hang le tai quay #POS-2509-0037 - Combo 2 ca phe + banh ngot
+2025-09-14,82000,KiotViet - Ban hang le tai quay #POS-2509-0046 - Ca phe u lanh bot bien
+2025-09-14,25000,KiotViet - Ban hang le tai quay #POS-2509-0059 - Ca phe den da
+2025-09-15,32000,KiotViet - Ban hang le tai quay #POS-2509-0053 - Ca phe sua da Sai Gon
+2025-09-15,245000,KiotViet - Ban hang le tai quay #POS-2509-0060 - Bill tiec sinh nhat 6 nguoi
+2025-09-16,58000,KiotViet - Ban hang le tai quay #POS-2509-0056 - Combo Ca phe + Banh mi
+2025-09-18,28000,KiotViet - Ban hang le tai quay #POS-2509-0038 - Banh croissant bo Phap
+2025-09-18,850000,KiotViet - Ban hang le tai quay #POS-2509-0040 - Combo hop qua tet ca phe
+2025-09-20,245000,KiotViet - Ban hang le tai quay #POS-2509-0034 - Bill tiec sinh nhat 6 nguoi
+2025-09-21,1250000,KiotViet - Ban hang le tai quay #POS-2509-0032 - Quyet toan ca sang POS
+2025-09-21,340000,KiotViet - Ban hang le tai quay #POS-2509-0050 - Bill hop van phong 8 ly
+2025-09-22,115000,KiotViet - Ban hang le tai quay #POS-2509-0047 - Combo 2 ly Cold brew
+2025-09-23,168000,KiotViet - Ban hang le tai quay #POS-2509-0051 - Bill ban nhom 4 nguoi
+2025-09-24,1250000,KiotViet - Ban hang le tai quay #POS-2509-0035 - Quyet toan ca sang POS
+2025-09-26,450000,KiotViet - Ban hang le tai quay #POS-2509-0055 - Set combo an sang 8 nguoi
+2025-09-28,22000,KiotViet - Ban hang le tai quay #POS-2509-0039 - Nuoc ep dua hau
+2025-09-28,115000,KiotViet - Ban hang le tai quay #POS-2509-0041 - Combo 2 ly Cold brew
+2025-09-28,340000,KiotViet - Ban hang le tai quay #POS-2509-0052 - Bill hop van phong 8 ly
+2025-09-29,40000,KiotViet - Ban hang le tai quay #POS-2509-0049 - Nuoc cam ep nguyen chat
+2025-10-02,115000,KiotViet - Ban hang le tai quay #POS-2510-0075 - Combo 2 ly Cold brew
+2025-10-02,85000,KiotViet - Ban hang le tai quay #POS-2510-0085 - Binh Cold Brew mang ve 500ml
+2025-10-04,1850000,KiotViet - Ban hang le tai quay #POS-2510-0078 - Quyet toan ca chieu POS
+2025-10-05,18000,KiotViet - Ban hang le tai quay #POS-2510-0082 - Ca phe sua nong
+2025-10-06,15000,KiotViet - Ban hang le tai quay #POS-2510-0066 - Tra tac mat ong
+2025-10-08,1850000,KiotViet - Ban hang le tai quay #POS-2510-0076 - Quyet toan ca chieu POS
+2025-10-08,52000,KiotViet - Ban hang le tai quay #POS-2510-0081 - Socola da xay
+2025-10-11,115000,KiotViet - Ban hang le tai quay #POS-2510-0062 - Combo 2 ly Cold brew
+2025-10-11,1850000,KiotViet - Ban hang le tai quay #POS-2510-0071 - Quyet toan ca chieu POS
+2025-10-11,42000,KiotViet - Ban hang le tai quay #POS-2510-0088 - Tra dao cam sa
+2025-10-13,25000,KiotViet - Ban hang le tai quay #POS-2510-0089 - Ca phe den da
+2025-10-14,85000,KiotViet - Ban hang le tai quay #POS-2510-0086 - Binh Cold Brew mang ve 500ml
+2025-10-15,22000,KiotViet - Ban hang le tai quay #POS-2510-0069 - Nuoc ep dua hau
+2025-10-15,58000,KiotViet - Ban hang le tai quay #POS-2510-0074 - Combo Ca phe + Banh mi
+2025-10-16,35000,KiotViet - Ban hang le tai quay #POS-2510-0067 - Banh mi pate cha lua
+2025-10-20,39000,KiotViet - Ban hang le tai quay #POS-2510-0063 - Ca phe cot dua
+2025-10-21,49000,KiotViet - Ban hang le tai quay #POS-2510-0064 - Latte matcha
+2025-10-24,75000,KiotViet - Ban hang le tai quay #POS-2510-0065 - Set tra chanh + Huong duong ban lon
+2025-10-24,115000,KiotViet - Ban hang le tai quay #POS-2510-0072 - Combo 2 ly Cold brew
+2025-10-24,168000,KiotViet - Ban hang le tai quay #POS-2510-0087 - Bill ban nhom 4 nguoi
+2025-10-26,680000,KiotViet - Ban hang le tai quay #POS-2510-0079 - Bao bi 2kg hat ca phe bieu tang
+2025-10-26,340000,KiotViet - Ban hang le tai quay #POS-2510-0084 - Bill hop van phong 8 ly
+2025-10-27,550000,KiotViet - Ban hang le tai quay #POS-2510-0070 - Binh giu nhiet logo Ca Phe Xanh
+2025-10-29,18000,KiotViet - Ban hang le tai quay #POS-2510-0077 - Ca phe sua nong
+2025-10-29,1850000,KiotViet - Ban hang le tai quay #POS-2510-0083 - Quyet toan ca chieu POS
+2025-10-29,15000,KiotViet - Ban hang le tai quay #POS-2510-0090 - Tra tac mat ong
+2025-10-30,1850000,KiotViet - Ban hang le tai quay #POS-2510-0073 - Quyet toan ca chieu POS
+2025-10-30,168000,KiotViet - Ban hang le tai quay #POS-2510-0080 - Bill ban nhom 4 nguoi
+2025-10-31,42000,KiotViet - Ban hang le tai quay #POS-2510-0061 - Tra dao cam sa
+2025-10-31,28000,KiotViet - Ban hang le tai quay #POS-2510-0068 - Banh croissant bo Phap
+2025-11-02,18000,KiotViet - Ban hang le tai quay #POS-2511-0092 - Ca phe sua nong
+2025-11-05,115000,KiotViet - Ban hang le tai quay #POS-2511-0096 - Combo 2 ly Cold brew
+2025-11-05,280000,KiotViet - Ban hang le tai quay #POS-2511-0105 - Ca phe hat rang xay 1kg tai quay
+2025-11-05,65000,KiotViet - Ban hang le tai quay #POS-2511-0111 - Tra hoa cuc mat ong am
+2025-11-06,28000,KiotViet - Ban hang le tai quay #POS-2511-0115 - Banh croissant bo Phap
+2025-11-07,62000,KiotViet - Ban hang le tai quay #POS-2511-0110 - Combo 2 ca phe + banh ngot
+2025-11-08,62000,KiotViet - Ban hang le tai quay #POS-2511-0094 - Combo 2 ca phe + banh ngot
+2025-11-08,39000,KiotViet - Ban hang le tai quay #POS-2511-0095 - Ca phe cot dua
+2025-11-08,280000,KiotViet - Ban hang le tai quay #POS-2511-0119 - Ca phe hat rang xay 1kg tai quay
+2025-11-09,280000,KiotViet - Ban hang le tai quay #POS-2511-0103 - Ca phe hat rang xay 1kg tai quay
+2025-11-09,1850000,KiotViet - Ban hang le tai quay #POS-2511-0116 - Quyet toan ca chieu POS
+2025-11-09,45000,KiotViet - Ban hang le tai quay #POS-2511-0120 - Cold brew cam sa
+2025-11-12,1250000,KiotViet - Ban hang le tai quay #POS-2511-0097 - Quyet toan ca sang POS
+2025-11-12,1250000,KiotViet - Ban hang le tai quay #POS-2511-0104 - Quyet toan ca sang POS
+2025-11-14,15000,KiotViet - Ban hang le tai quay #POS-2511-0106 - Tra tac mat ong
+2025-11-15,680000,KiotViet - Ban hang le tai quay #POS-2511-0117 - Bao bi 2kg hat ca phe bieu tang
+2025-11-15,168000,KiotViet - Ban hang le tai quay #POS-2511-0118 - Bill ban nhom 4 nguoi
+2025-11-16,245000,KiotViet - Ban hang le tai quay #POS-2511-0100 - Bill tiec sinh nhat 6 nguoi
+2025-11-18,18000,KiotViet - Ban hang le tai quay #POS-2511-0101 - Ca phe sua nong
+2025-11-20,28000,KiotViet - Ban hang le tai quay #POS-2511-0107 - Banh croissant bo Phap
+2025-11-20,550000,KiotViet - Ban hang le tai quay #POS-2511-0112 - Binh giu nhiet logo Ca Phe Xanh
+2025-11-22,72000,KiotViet - Ban hang le tai quay #POS-2511-0098 - Tra sua tran chau size L
+2025-11-22,1850000,KiotViet - Ban hang le tai quay #POS-2511-0099 - Quyet toan ca chieu POS
+2025-11-22,115000,KiotViet - Ban hang le tai quay #POS-2511-0113 - Combo 2 ly Cold brew
+2025-11-23,58000,KiotViet - Ban hang le tai quay #POS-2511-0093 - Combo Ca phe + Banh mi
+2025-11-25,18000,KiotViet - Ban hang le tai quay #POS-2511-0091 - Ca phe sua nong
+2025-11-28,115000,KiotViet - Ban hang le tai quay #POS-2511-0109 - Combo 2 ly Cold brew
+2025-11-28,75000,KiotViet - Ban hang le tai quay #POS-2511-0114 - Set tra chanh + Huong duong ban lon
+2025-11-30,115000,KiotViet - Ban hang le tai quay #POS-2511-0102 - Combo 2 ly Cold brew
+2025-11-30,280000,KiotViet - Ban hang le tai quay #POS-2511-0108 - Ca phe hat rang xay 1kg tai quay
+2025-12-01,75000,KiotViet - Ban hang le tai quay #POS-2512-0130 - Set tra chanh + Huong duong ban lon
+2025-12-04,950000,KiotViet - Ban hang le tai quay #POS-2512-0121 - Hop qua hat Arabica cao cap
+2025-12-06,42000,KiotViet - Ban hang le tai quay #POS-2512-0134 - Tra dao cam sa
+2025-12-07,62000,KiotViet - Ban hang le tai quay #POS-2512-0129 - Combo 2 ca phe + banh ngot
+2025-12-07,25000,KiotViet - Ban hang le tai quay #POS-2512-0146 - Ca phe den da
+2025-12-07,32000,KiotViet - Ban hang le tai quay #POS-2512-0150 - Ca phe sua da Sai Gon
+2025-12-08,280000,KiotViet - Ban hang le tai quay #POS-2512-0135 - Ca phe hat rang xay 1kg tai quay
+2025-12-08,280000,KiotViet - Ban hang le tai quay #POS-2512-0140 - Ca phe hat rang xay 1kg tai quay
+2025-12-09,780000,KiotViet - Ban hang le tai quay #POS-2512-0131 - Combo tasting 3 vi cold brew
+2025-12-11,62000,KiotViet - Ban hang le tai quay #POS-2512-0145 - Combo 2 ca phe + banh ngot
+2025-12-12,18000,KiotViet - Ban hang le tai quay #POS-2512-0136 - Ca phe sua nong
+2025-12-14,1250000,KiotViet - Ban hang le tai quay #POS-2512-0128 - Quyet toan ca sang POS
+2025-12-14,35000,KiotViet - Ban hang le tai quay #POS-2512-0139 - Bac xiu da
+2025-12-16,18000,KiotViet - Ban hang le tai quay #POS-2512-0143 - Ca phe sua nong
+2025-12-17,65000,KiotViet - Ban hang le tai quay #POS-2512-0137 - Tra hoa cuc mat ong am
+2025-12-18,115000,KiotViet - Ban hang le tai quay #POS-2512-0123 - Combo 2 ly Cold brew
+2025-12-21,92000,KiotViet - Ban hang le tai quay #POS-2512-0122 - Set banh ngot tra chieu 3 nguoi
+2025-12-22,25000,KiotViet - Ban hang le tai quay #POS-2512-0132 - Ca phe den da
+2025-12-23,65000,KiotViet - Ban hang le tai quay #POS-2512-0138 - Tra hoa cuc mat ong am
+2025-12-23,1850000,KiotViet - Ban hang le tai quay #POS-2512-0141 - Quyet toan ca chieu POS
+2025-12-24,15000,KiotViet - Ban hang le tai quay #POS-2512-0149 - Tra tac mat ong
+2025-12-25,22000,KiotViet - Ban hang le tai quay #POS-2512-0124 - Nuoc ep dua hau
+2025-12-26,62000,KiotViet - Ban hang le tai quay #POS-2512-0125 - Combo 2 ca phe + banh ngot
+2025-12-26,680000,KiotViet - Ban hang le tai quay #POS-2512-0133 - Bao bi 2kg hat ca phe bieu tang
+2025-12-27,22000,KiotViet - Ban hang le tai quay #POS-2512-0127 - Nuoc ep dua hau
+2025-12-27,15000,KiotViet - Ban hang le tai quay #POS-2512-0142 - Tra tac mat ong
+2025-12-27,28000,KiotViet - Ban hang le tai quay #POS-2512-0144 - Banh croissant bo Phap
+2025-12-30,15000,KiotViet - Ban hang le tai quay #POS-2512-0126 - Tra tac mat ong
+2025-12-31,72000,KiotViet - Ban hang le tai quay #POS-2512-0147 - Tra sua tran chau size L
+2025-12-31,168000,KiotViet - Ban hang le tai quay #POS-2512-0148 - Bill ban nhom 4 nguoi
+2026-01-03,55000,KiotViet - Ban hang le tai quay #POS-2601-0152 - Capuchino nong
+2026-01-03,550000,KiotViet - Ban hang le tai quay #POS-2601-0179 - Binh giu nhiet logo Ca Phe Xanh
+2026-01-04,680000,KiotViet - Ban hang le tai quay #POS-2601-0168 - Bao bi 2kg hat ca phe bieu tang
+2026-01-07,340000,KiotViet - Ban hang le tai quay #POS-2601-0154 - Bill hop van phong 8 ly
+2026-01-07,245000,KiotViet - Ban hang le tai quay #POS-2601-0155 - Bill tiec sinh nhat 6 nguoi
+2026-01-08,15000,KiotViet - Ban hang le tai quay #POS-2601-0162 - Tra tac mat ong
+2026-01-11,340000,KiotViet - Ban hang le tai quay #POS-2601-0153 - Bill hop van phong 8 ly
+2026-01-11,39000,KiotViet - Ban hang le tai quay #POS-2601-0165 - Ca phe cot dua
+2026-01-13,32000,KiotViet - Ban hang le tai quay #POS-2601-0175 - Ca phe sua da Sai Gon
+2026-01-14,32000,KiotViet - Ban hang le tai quay #POS-2601-0167 - Ca phe sua da Sai Gon
+2026-01-14,95000,KiotViet - Ban hang le tai quay #POS-2601-0180 - Phin nhom cao cap kem goi hat 250g
+2026-01-15,115000,KiotViet - Ban hang le tai quay #POS-2601-0174 - Combo 2 ly Cold brew
+2026-01-16,55000,KiotViet - Ban hang le tai quay #POS-2601-0151 - Capuchino nong
+2026-01-17,28000,KiotViet - Ban hang le tai quay #POS-2601-0158 - Banh croissant bo Phap
+2026-01-19,28000,KiotViet - Ban hang le tai quay #POS-2601-0156 - Banh croissant bo Phap
+2026-01-19,95000,KiotViet - Ban hang le tai quay #POS-2601-0173 - Phin nhom cao cap kem goi hat 250g
+2026-01-20,75000,KiotViet - Ban hang le tai quay #POS-2601-0166 - Set tra chanh + Huong duong ban lon
+2026-01-21,18000,KiotViet - Ban hang le tai quay #POS-2601-0159 - Ca phe sua nong
+2026-01-21,72000,KiotViet - Ban hang le tai quay #POS-2601-0164 - Tra sua tran chau size L
+2026-01-21,168000,KiotViet - Ban hang le tai quay #POS-2601-0171 - Bill ban nhom 4 nguoi
+2026-01-22,28000,KiotViet - Ban hang le tai quay #POS-2601-0160 - Banh croissant bo Phap
+2026-01-22,72000,KiotViet - Ban hang le tai quay #POS-2601-0172 - Tra sua tran chau size L
+2026-01-23,40000,KiotViet - Ban hang le tai quay #POS-2601-0177 - Nuoc cam ep nguyen chat
+2026-01-25,22000,KiotViet - Ban hang le tai quay #POS-2601-0169 - Nuoc ep dua hau
+2026-01-25,35000,KiotViet - Ban hang le tai quay #POS-2601-0176 - Bac xiu da
+2026-01-26,58000,KiotViet - Ban hang le tai quay #POS-2601-0157 - Combo Ca phe + Banh mi
+2026-01-26,280000,KiotViet - Ban hang le tai quay #POS-2601-0178 - Ca phe hat rang xay 1kg tai quay
+2026-01-29,1850000,KiotViet - Ban hang le tai quay #POS-2601-0170 - Quyet toan ca chieu POS
+2026-01-30,65000,KiotViet - Ban hang le tai quay #POS-2601-0161 - Tra hoa cuc mat ong am
+2026-01-30,39000,KiotViet - Ban hang le tai quay #POS-2601-0163 - Ca phe cot dua
+2026-02-01,82000,KiotViet - Ban hang le tai quay #POS-2602-0189 - Ca phe u lanh bot bien
+2026-02-01,1250000,KiotViet - Ban hang le tai quay #POS-2602-0197 - Quyet toan ca sang POS
+2026-02-01,340000,KiotViet - Ban hang le tai quay #POS-2602-0209 - Bill hop van phong 8 ly
+2026-02-01,58000,KiotViet - Ban hang le tai quay #POS-2602-0210 - Combo Ca phe + Banh mi
+2026-02-02,75000,KiotViet - Ban hang le tai quay #POS-2602-0201 - Set tra chanh + Huong duong ban lon
+2026-02-02,39000,KiotViet - Ban hang le tai quay #POS-2602-0203 - Ca phe cot dua
+2026-02-03,28000,KiotViet - Ban hang le tai quay #POS-2602-0202 - Banh croissant bo Phap
+2026-02-04,39000,KiotViet - Ban hang le tai quay #POS-2602-0198 - Ca phe cot dua
+2026-02-05,280000,KiotViet - Ban hang le tai quay #POS-2602-0196 - Ca phe hat rang xay 1kg tai quay
+2026-02-06,1850000,KiotViet - Ban hang le tai quay #POS-2602-0190 - Quyet toan ca chieu POS
+2026-02-07,32000,KiotViet - Ban hang le tai quay #POS-2602-0193 - Ca phe sua da Sai Gon
+2026-02-08,15000,KiotViet - Ban hang le tai quay #POS-2602-0188 - Tra tac mat ong
+2026-02-11,280000,KiotViet - Ban hang le tai quay #POS-2602-0207 - Ca phe hat rang xay 1kg tai quay
+2026-02-13,280000,KiotViet - Ban hang le tai quay #POS-2602-0191 - Ca phe hat rang xay 1kg tai quay
+2026-02-14,15000,KiotViet - Ban hang le tai quay #POS-2602-0208 - Tra tac mat ong
+2026-02-15,15000,KiotViet - Ban hang le tai quay #POS-2602-0204 - Tra tac mat ong
+2026-02-17,280000,KiotViet - Ban hang le tai quay #POS-2602-0194 - Ca phe hat rang xay 1kg tai quay
+2026-02-17,18000,KiotViet - Ban hang le tai quay #POS-2602-0206 - Ca phe sua nong
+2026-02-18,850000,KiotViet - Ban hang le tai quay #POS-2602-0183 - Combo hop qua tet ca phe
+2026-02-18,92000,KiotViet - Ban hang le tai quay #POS-2602-0205 - Set banh ngot tra chieu 3 nguoi
+2026-02-20,1250000,KiotViet - Ban hang le tai quay #POS-2602-0182 - Quyet toan ca sang POS
+2026-02-20,1250000,KiotViet - Ban hang le tai quay #POS-2602-0184 - Quyet toan ca sang POS
+2026-02-22,25000,KiotViet - Ban hang le tai quay #POS-2602-0200 - Ca phe den da
+2026-02-23,280000,KiotViet - Ban hang le tai quay #POS-2602-0192 - Ca phe hat rang xay 1kg tai quay
+2026-02-24,39000,KiotViet - Ban hang le tai quay #POS-2602-0186 - Ca phe cot dua
+2026-02-26,45000,KiotViet - Ban hang le tai quay #POS-2602-0195 - Cold brew cam sa
+2026-02-26,18000,KiotViet - Ban hang le tai quay #POS-2602-0199 - Ca phe sua nong
+2026-02-28,1250000,KiotViet - Ban hang le tai quay #POS-2602-0181 - Quyet toan ca sang POS
+2026-02-28,45000,KiotViet - Ban hang le tai quay #POS-2602-0185 - Cold brew cam sa
+2026-02-28,35000,KiotViet - Ban hang le tai quay #POS-2602-0187 - Banh mi pate cha lua
+2026-03-01,25000,KiotViet - Ban hang le tai quay #POS-2603-0217 - Ca phe den da
+2026-03-03,15000,KiotViet - Ban hang le tai quay #POS-2603-0212 - Tra tac mat ong
+2026-03-05,115000,KiotViet - Ban hang le tai quay #POS-2603-0214 - Combo 2 ly Cold brew
+2026-03-05,55000,KiotViet - Ban hang le tai quay #POS-2603-0220 - Capuchino nong
+2026-03-05,850000,KiotViet - Ban hang le tai quay #POS-2603-0234 - Combo hop qua tet ca phe
+2026-03-06,75000,KiotViet - Ban hang le tai quay #POS-2603-0231 - Set tra chanh + Huong duong ban lon
+2026-03-08,18000,KiotViet - Ban hang le tai quay #POS-2603-0218 - Ca phe sua nong
+2026-03-11,115000,KiotViet - Ban hang le tai quay #POS-2603-0237 - Combo 2 ly Cold brew
+2026-03-12,92000,KiotViet - Ban hang le tai quay #POS-2603-0230 - Set banh ngot tra chieu 3 nguoi
+2026-03-13,780000,KiotViet - Ban hang le tai quay #POS-2603-0228 - Combo tasting 3 vi cold brew
+2026-03-14,62000,KiotViet - Ban hang le tai quay #POS-2603-0222 - Combo 2 ca phe + banh ngot
+2026-03-15,115000,KiotViet - Ban hang le tai quay #POS-2603-0235 - Combo 2 ly Cold brew
+2026-03-16,115000,KiotViet - Ban hang le tai quay #POS-2603-0221 - Combo 2 ly Cold brew
+2026-03-17,58000,KiotViet - Ban hang le tai quay #POS-2603-0232 - Combo Ca phe + Banh mi
+2026-03-20,1250000,KiotViet - Ban hang le tai quay #POS-2603-0211 - Quyet toan ca sang POS
+2026-03-21,58000,KiotViet - Ban hang le tai quay #POS-2603-0233 - Combo Ca phe + Banh mi
+2026-03-21,49000,KiotViet - Ban hang le tai quay #POS-2603-0236 - Latte matcha
+2026-03-21,18000,KiotViet - Ban hang le tai quay #POS-2603-0239 - Ca phe sua nong
+2026-03-22,1250000,KiotViet - Ban hang le tai quay #POS-2603-0215 - Quyet toan ca sang POS
+2026-03-22,82000,KiotViet - Ban hang le tai quay #POS-2603-0229 - Ca phe u lanh bot bien
+2026-03-22,45000,KiotViet - Ban hang le tai quay #POS-2603-0238 - Cold brew cam sa
+2026-03-22,52000,KiotViet - Ban hang le tai quay #POS-2603-0240 - Socola da xay
+2026-03-24,1850000,KiotViet - Ban hang le tai quay #POS-2603-0216 - Quyet toan ca chieu POS
+2026-03-24,115000,KiotViet - Ban hang le tai quay #POS-2603-0219 - Combo 2 ly Cold brew
+2026-03-24,65000,KiotViet - Ban hang le tai quay #POS-2603-0226 - Tra hoa cuc mat ong am
+2026-03-25,52000,KiotViet - Ban hang le tai quay #POS-2603-0227 - Socola da xay
+2026-03-26,22000,KiotViet - Ban hang le tai quay #POS-2603-0213 - Nuoc ep dua hau
+2026-03-27,550000,KiotViet - Ban hang le tai quay #POS-2603-0223 - Binh giu nhiet logo Ca Phe Xanh
+2026-03-28,115000,KiotViet - Ban hang le tai quay #POS-2603-0225 - Combo 2 ly Cold brew
+2026-03-31,850000,KiotViet - Ban hang le tai quay #POS-2603-0224 - Combo hop qua tet ca phe
+2026-04-01,35000,KiotViet - Ban hang le tai quay #POS-2604-0249 - Bac xiu da
+2026-04-01,1250000,KiotViet - Ban hang le tai quay #POS-2604-0250 - Quyet toan ca sang POS
+2026-04-02,680000,KiotViet - Ban hang le tai quay #POS-2604-0245 - Bao bi 2kg hat ca phe bieu tang
+2026-04-03,42000,KiotViet - Ban hang le tai quay #POS-2604-0258 - Tra dao cam sa
+2026-04-04,1850000,KiotViet - Ban hang le tai quay #POS-2604-0247 - Quyet toan ca chieu POS
+2026-04-04,780000,KiotViet - Ban hang le tai quay #POS-2604-0255 - Combo tasting 3 vi cold brew
+2026-04-04,25000,KiotViet - Ban hang le tai quay #POS-2604-0265 - Ca phe den da
+2026-04-06,52000,KiotViet - Ban hang le tai quay #POS-2604-0246 - Socola da xay
+2026-04-07,280000,KiotViet - Ban hang le tai quay #POS-2604-0270 - Ca phe hat rang xay 1kg tai quay
+2026-04-10,340000,KiotViet - Ban hang le tai quay #POS-2604-0241 - Bill hop van phong 8 ly
+2026-04-11,55000,KiotViet - Ban hang le tai quay #POS-2604-0256 - Capuchino nong
+2026-04-11,850000,KiotViet - Ban hang le tai quay #POS-2604-0268 - Combo hop qua tet ca phe
+2026-04-12,42000,KiotViet - Ban hang le tai quay #POS-2604-0244 - Tra dao cam sa
+2026-04-18,280000,KiotViet - Ban hang le tai quay #POS-2604-0261 - Ca phe hat rang xay 1kg tai quay
+2026-04-19,780000,KiotViet - Ban hang le tai quay #POS-2604-0248 - Combo tasting 3 vi cold brew
+2026-04-19,1250000,KiotViet - Ban hang le tai quay #POS-2604-0254 - Quyet toan ca sang POS
+2026-04-20,15000,KiotViet - Ban hang le tai quay #POS-2604-0251 - Tra tac mat ong
+2026-04-21,245000,KiotViet - Ban hang le tai quay #POS-2604-0263 - Bill tiec sinh nhat 6 nguoi
+2026-04-21,1250000,KiotViet - Ban hang le tai quay #POS-2604-0269 - Quyet toan ca sang POS
+2026-04-22,35000,KiotViet - Ban hang le tai quay #POS-2604-0267 - Bac xiu da
+2026-04-26,39000,KiotViet - Ban hang le tai quay #POS-2604-0252 - Ca phe cot dua
+2026-04-26,95000,KiotViet - Ban hang le tai quay #POS-2604-0266 - Phin nhom cao cap kem goi hat 250g
+2026-04-27,75000,KiotViet - Ban hang le tai quay #POS-2604-0253 - Set tra chanh + Huong duong ban lon
+2026-04-27,280000,KiotViet - Ban hang le tai quay #POS-2604-0257 - Ca phe hat rang xay 1kg tai quay
+2026-04-27,42000,KiotViet - Ban hang le tai quay #POS-2604-0260 - Tra dao cam sa
+2026-04-27,35000,KiotViet - Ban hang le tai quay #POS-2604-0262 - Banh mi pate cha lua
+2026-04-28,18000,KiotViet - Ban hang le tai quay #POS-2604-0259 - Ca phe sua nong
+2026-04-29,39000,KiotViet - Ban hang le tai quay #POS-2604-0242 - Ca phe cot dua
+2026-04-29,58000,KiotViet - Ban hang le tai quay #POS-2604-0243 - Combo Ca phe + Banh mi
+2026-04-30,1850000,KiotViet - Ban hang le tai quay #POS-2604-0264 - Quyet toan ca chieu POS
+2026-05-02,450000,KiotViet - Ban hang le tai quay #POS-2605-0278 - Set combo an sang 8 nguoi
+2026-05-02,40000,KiotViet - Ban hang le tai quay #POS-2605-0299 - Nuoc cam ep nguyen chat
+2026-05-03,1850000,KiotViet - Ban hang le tai quay #POS-2605-0272 - Quyet toan ca chieu POS
+2026-05-03,75000,KiotViet - Ban hang le tai quay #POS-2605-0280 - Set tra chanh + Huong duong ban lon
+2026-05-04,340000,KiotViet - Ban hang le tai quay #POS-2605-0284 - Bill hop van phong 8 ly
+2026-05-04,82000,KiotViet - Ban hang le tai quay #POS-2605-0285 - Ca phe u lanh bot bien
+2026-05-05,42000,KiotViet - Ban hang le tai quay #POS-2605-0271 - Tra dao cam sa
+2026-05-05,22000,KiotViet - Ban hang le tai quay #POS-2605-0274 - Nuoc ep dua hau
+2026-05-05,22000,KiotViet - Ban hang le tai quay #POS-2605-0291 - Nuoc ep dua hau
+2026-05-05,62000,KiotViet - Ban hang le tai quay #POS-2605-0292 - Combo 2 ca phe + banh ngot
+2026-05-06,92000,KiotViet - Ban hang le tai quay #POS-2605-0279 - Set banh ngot tra chieu 3 nguoi
+2026-05-06,28000,KiotViet - Ban hang le tai quay #POS-2605-0297 - Banh croissant bo Phap
+2026-05-06,40000,KiotViet - Ban hang le tai quay #POS-2605-0298 - Nuoc cam ep nguyen chat
+2026-05-07,52000,KiotViet - Ban hang le tai quay #POS-2605-0282 - Socola da xay
+2026-05-07,1850000,KiotViet - Ban hang le tai quay #POS-2605-0289 - Quyet toan ca chieu POS
+2026-05-07,1250000,KiotViet - Ban hang le tai quay #POS-2605-0290 - Quyet toan ca sang POS
+2026-05-08,42000,KiotViet - Ban hang le tai quay #POS-2605-0273 - Tra dao cam sa
+2026-05-09,850000,KiotViet - Ban hang le tai quay #POS-2605-0296 - Combo hop qua tet ca phe
+2026-05-10,450000,KiotViet - Ban hang le tai quay #POS-2605-0275 - Set combo an sang 8 nguoi
+2026-05-16,39000,KiotViet - Ban hang le tai quay #POS-2605-0287 - Ca phe cot dua
+2026-05-16,35000,KiotViet - Ban hang le tai quay #POS-2605-0294 - Banh mi pate cha lua
+2026-05-17,92000,KiotViet - Ban hang le tai quay #POS-2605-0276 - Set banh ngot tra chieu 3 nguoi
+2026-05-17,25000,KiotViet - Ban hang le tai quay #POS-2605-0295 - Ca phe den da
+2026-05-21,1250000,KiotViet - Ban hang le tai quay #POS-2605-0277 - Quyet toan ca sang POS
+2026-05-24,115000,KiotViet - Ban hang le tai quay #POS-2605-0283 - Combo 2 ly Cold brew
+2026-05-24,75000,KiotViet - Ban hang le tai quay #POS-2605-0286 - Set tra chanh + Huong duong ban lon
+2026-05-25,35000,KiotViet - Ban hang le tai quay #POS-2605-0281 - Bac xiu da
+2026-05-27,45000,KiotViet - Ban hang le tai quay #POS-2605-0300 - Cold brew cam sa
+2026-05-30,1250000,KiotViet - Ban hang le tai quay #POS-2605-0288 - Quyet toan ca sang POS
+2026-05-31,1250000,KiotViet - Ban hang le tai quay #POS-2605-0293 - Quyet toan ca sang POS
+2026-06-01,92000,KiotViet - Ban hang le tai quay #POS-2606-0310 - Set banh ngot tra chieu 3 nguoi
+2026-06-01,115000,KiotViet - Ban hang le tai quay #POS-2606-0316 - Combo 2 ly Cold brew
+2026-06-02,40000,KiotViet - Ban hang le tai quay #POS-2606-0308 - Nuoc cam ep nguyen chat
+2026-06-04,780000,KiotViet - Ban hang le tai quay #POS-2606-0326 - Combo tasting 3 vi cold brew
+2026-06-05,18000,KiotViet - Ban hang le tai quay #POS-2606-0309 - Ca phe sua nong
+2026-06-06,39000,KiotViet - Ban hang le tai quay #POS-2606-0307 - Ca phe cot dua
+2026-06-06,18000,KiotViet - Ban hang le tai quay #POS-2606-0323 - Ca phe sua nong
+2026-06-07,22000,KiotViet - Ban hang le tai quay #POS-2606-0318 - Nuoc ep dua hau
+2026-06-07,25000,KiotViet - Ban hang le tai quay #POS-2606-0328 - Ca phe den da
+2026-06-14,49000,KiotViet - Ban hang le tai quay #POS-2606-0302 - Latte matcha
+2026-06-15,22000,KiotViet - Ban hang le tai quay #POS-2606-0305 - Nuoc ep dua hau
+2026-06-15,280000,KiotViet - Ban hang le tai quay #POS-2606-0322 - Ca phe hat rang xay 1kg tai quay
+2026-06-16,40000,KiotViet - Ban hang le tai quay #POS-2606-0314 - Nuoc cam ep nguyen chat
+2026-06-16,680000,KiotViet - Ban hang le tai quay #POS-2606-0315 - Bao bi 2kg hat ca phe bieu tang
+2026-06-19,18000,KiotViet - Ban hang le tai quay #POS-2606-0324 - Ca phe sua nong
+2026-06-20,115000,KiotViet - Ban hang le tai quay #POS-2606-0304 - Combo 2 ly Cold brew
+2026-06-20,95000,KiotViet - Ban hang le tai quay #POS-2606-0329 - Phin nhom cao cap kem goi hat 250g
+2026-06-21,18000,KiotViet - Ban hang le tai quay #POS-2606-0301 - Ca phe sua nong
+2026-06-22,42000,KiotViet - Ban hang le tai quay #POS-2606-0311 - Tra dao cam sa
+2026-06-24,450000,KiotViet - Ban hang le tai quay #POS-2606-0317 - Set combo an sang 8 nguoi
+2026-06-25,680000,KiotViet - Ban hang le tai quay #POS-2606-0312 - Bao bi 2kg hat ca phe bieu tang
+2026-06-25,75000,KiotViet - Ban hang le tai quay #POS-2606-0325 - Set tra chanh + Huong duong ban lon
+2026-06-27,15000,KiotViet - Ban hang le tai quay #POS-2606-0303 - Tra tac mat ong
+2026-06-27,55000,KiotViet - Ban hang le tai quay #POS-2606-0313 - Capuchino nong
+2026-06-28,1850000,KiotViet - Ban hang le tai quay #POS-2606-0321 - Quyet toan ca chieu POS
+2026-06-28,280000,KiotViet - Ban hang le tai quay #POS-2606-0327 - Ca phe hat rang xay 1kg tai quay
+2026-06-28,550000,KiotViet - Ban hang le tai quay #POS-2606-0330 - Binh giu nhiet logo Ca Phe Xanh
+2026-06-29,450000,KiotViet - Ban hang le tai quay #POS-2606-0306 - Set combo an sang 8 nguoi
+2026-06-29,49000,KiotViet - Ban hang le tai quay #POS-2606-0319 - Latte matcha
+2026-06-29,340000,KiotViet - Ban hang le tai quay #POS-2606-0320 - Bill hop van phong 8 ly
+2026-07-01,1250000,KiotViet - Ban hang le tai quay #POS-2607-0341 - Quyet toan ca sang POS
+2026-07-01,850000,KiotViet - Ban hang le tai quay #POS-2607-0351 - Combo hop qua tet ca phe
+2026-07-03,35000,KiotViet - Ban hang le tai quay #POS-2607-0331 - Bac xiu da
+2026-07-04,52000,KiotViet - Ban hang le tai quay #POS-2607-0339 - Socola da xay
+2026-07-05,85000,KiotViet - Ban hang le tai quay #POS-2607-0336 - Binh Cold Brew mang ve 500ml
+2026-07-05,22000,KiotViet - Ban hang le tai quay #POS-2607-0350 - Nuoc ep dua hau
+2026-07-05,1250000,KiotViet - Ban hang le tai quay #POS-2607-0359 - Quyet toan ca sang POS
+2026-07-06,18000,KiotViet - Ban hang le tai quay #POS-2607-0338 - Ca phe sua nong
+2026-07-06,1250000,KiotViet - Ban hang le tai quay #POS-2607-0354 - Quyet toan ca sang POS
+2026-07-09,62000,KiotViet - Ban hang le tai quay #POS-2607-0349 - Combo 2 ca phe + banh ngot
+2026-07-10,18000,KiotViet - Ban hang le tai quay #POS-2607-0347 - Ca phe sua nong
+2026-07-11,115000,KiotViet - Ban hang le tai quay #POS-2607-0332 - Combo 2 ly Cold brew
+2026-07-11,25000,KiotViet - Ban hang le tai quay #POS-2607-0355 - Ca phe den da
+2026-07-14,65000,KiotViet - Ban hang le tai quay #POS-2607-0357 - Tra hoa cuc mat ong am
+2026-07-15,550000,KiotViet - Ban hang le tai quay #POS-2607-0358 - Binh giu nhiet logo Ca Phe Xanh
+2026-07-16,55000,KiotViet - Ban hang le tai quay #POS-2607-0345 - Capuchino nong
+2026-07-16,95000,KiotViet - Ban hang le tai quay #POS-2607-0352 - Phin nhom cao cap kem goi hat 250g
+2026-07-18,39000,KiotViet - Ban hang le tai quay #POS-2607-0337 - Ca phe cot dua
+2026-07-18,1850000,KiotViet - Ban hang le tai quay #POS-2607-0342 - Quyet toan ca chieu POS
+2026-07-18,42000,KiotViet - Ban hang le tai quay #POS-2607-0353 - Tra dao cam sa
+2026-07-20,55000,KiotViet - Ban hang le tai quay #POS-2607-0340 - Capuchino nong
+2026-07-20,32000,KiotViet - Ban hang le tai quay #POS-2607-0343 - Ca phe sua da Sai Gon
+2026-07-21,18000,KiotViet - Ban hang le tai quay #POS-2607-0333 - Ca phe sua nong
+2026-07-23,450000,KiotViet - Ban hang le tai quay #POS-2607-0356 - Set combo an sang 8 nguoi
+2026-07-24,950000,KiotViet - Ban hang le tai quay #POS-2607-0348 - Hop qua hat Arabica cao cap
+2026-07-25,168000,KiotViet - Ban hang le tai quay #POS-2607-0344 - Bill ban nhom 4 nguoi
+2026-07-26,45000,KiotViet - Ban hang le tai quay #POS-2607-0334 - Cold brew cam sa
+2026-07-26,1850000,KiotViet - Ban hang le tai quay #POS-2607-0335 - Quyet toan ca chieu POS
+2026-07-27,1250000,KiotViet - Ban hang le tai quay #POS-2607-0360 - Quyet toan ca sang POS
+2026-07-30,850000,KiotViet - Ban hang le tai quay #POS-2607-0346 - Combo hop qua tet ca phe

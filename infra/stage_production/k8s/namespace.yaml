@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: believeledger
+  labels:
+    app.kubernetes.io/name: believeledger
+    app.kubernetes.io/part-of: believeledger-fintech
+    pod-security.kubernetes.io/enforce: restricted

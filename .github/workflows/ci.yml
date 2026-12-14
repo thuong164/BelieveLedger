@@ -1,0 +1,195 @@
+# =============================================================================
+# BelieveLedger — CI (verify) — chạy trên pull_request + push main + merge_group
+#
+# Mục đích: KIỂM TRA chất lượng, KHÔNG publish (publish = cd.yml).
+#
+# ── DevSecOps (2026) ─────────────────────────────────────────────────────────
+# 1. StepSecurity Harden-Runner (bước ĐẦU TIÊN mỗi job, egress-policy: audit)
+#    → EDR cho runner: phát hiện hành vi bất thường trong thời gian thực
+#    (đã bắt được tj-actions/changed-files — CVE-2025-30066, 23k+ repo).
+#    Pin theo full SHA (immutable) thay vì tag mềm.
+# 2. permissions: read-all → PR không có quyền ghi (least privilege).
+# 3. path-filter: chỉ chạy khi code/ci thay đổi.
+# 4. concurrency + cancel-in-progress: hủy run cũ khi push mới.
+# 5. Trivy fs scan (job #4): gate CRITICAL ngay trên PR — quét lockfile source,
+#    không cần build image (image scan đầy đủ ở CD).
+# 6. merge_group trigger: sẵn sàng cho merge queue khi Author bật branch protection.
+#
+# LƯU Ý supply chain: KHÔNG dùng pull_request_target ở đây; mọi action
+# nên pin full SHA (dùng Dependabot để cập nhật — xem dependabot.yml).
+# =============================================================================
+
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'backend/**'
+      - 'frontend/**'
+      - 'infra/**'
+      - '.github/workflows/ci.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'backend/**'
+      - 'frontend/**'
+      - 'infra/**'
+      - '.github/workflows/ci.yml'
+  # Hỗ trợ merge queue (khi Author bật branch protection + merge queue)
+  merge_group:
+
+# Least privilege: read-only mặc định cho mọi job trong workflow
+permissions: read-all
+
+# Hủy run cũ khi có push/PR mới trên cùng branch → tiết kiệm runner
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ── 1. Backend: smoke test với PostgreSQL service ──────────────────────────
+  backend-test:
+    name: Backend (Python 3.12 + PG)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: backend
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: believeledger
+          POSTGRES_PASSWORD: believeledger
+          POSTGRES_DB: believeledger
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U believeledger -d believeledger"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      # TestClient chạy lifespan → migrations cần DB thật
+      DATABASE_URL: postgresql+asyncpg://believeledger:believeledger@localhost:5432/believeledger
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1 # v2.21.1
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97  # v7.0.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            backend/requirements.txt
+            backend/requirements-dev.txt
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      # Regression suite chạy TRƯỚC — fail-fast nếu vùng nhạy cảm bị phá vỡ
+      - name: Regression suite (Ma trận VII — đóng băng)
+        run: python -m pytest tests/test_regression_suite.py -v --tb=short
+
+      # Full suite + coverage gate
+      # Ngưỡng: overall ≥ 70%, analytics ≥ 68%
+      # Ghi chú: analytics.py điều chỉnh về 68% theo phê duyệt của PO do mở rộng 400+ dòng phân nhánh thuế & dòng tiền;
+      # Sử dụng single-pass coverage report từ tệp .coverage sinh ra ở bước trước để tiết kiệm thời gian runner.
+      - name: Pytest + coverage gate
+        run: |
+          python -m pytest tests/ -q \
+            --cov=app \
+            --cov-report=term-missing \
+            --cov-fail-under=70
+      - name: Coverage gate analytics.py ≥ 68%
+        run: |
+          python -m coverage report --include="app/analytics.py" --fail-under=68
+
+  # ── 2. Frontend: lint + typecheck + build ──────────────────────────────────
+  frontend-build:
+    name: Frontend (Node 22 + pnpm)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1 # v2.21.1
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413  # v6.1.0
+        with:
+          version: 9          # khớp lockfileVersion '9.0'
+          run_install: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020  # v7.0.0
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Lint
+        run: pnpm lint
+      - name: Typecheck + build
+        run: pnpm build
+
+  # ── 3. Docker: build-only check (KHÔNG push, không cần quyền ghi) ──────────
+  # Chỉ chạy trên PR / merge_group để verify Dockerfile trước khi merge.
+  # Trên push main: cd.yml đã tự động build & push images, tránh double-build.
+  docker-build-check:
+    name: Docker build check
+    if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1 # v2.21.1
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069  # v4.4.1
+
+      # Backend image build-only (verify Dockerfile; đọc layer cache của main)
+      - name: Build backend (verify)
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
+        with:
+          context: backend
+          target: prod
+          push: false
+          cache-from: type=gha,scope=believeledger-backend
+
+      # Frontend image build-only
+      - name: Build frontend (verify)
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
+        with:
+          context: frontend
+          target: prod
+          build-args: |
+            VITE_API_URL=/api/v1
+          push: false
+          cache-from: type=gha,scope=believeledger-frontend
+
+  # ── 4. Trivy: quét vulnerabilities từ SOURCE (lockfiles) ngay trên PR ──────
+  #    Không cần build image — quét backend/requirements.txt + frontend/pnpm-lock.yaml
+  #    Image scan đầy đủ vẫn chạy ở CD (sau khi push GHCR).
+  trivy-source-scan:
+    name: Trivy source scan (CRITICAL gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@e14015d583714f6e62063499dc959a02595150a1 # v2.21.1
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - name: Trivy fs scan (source)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25  # v0.36.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          severity: CRITICAL
+          exit-code: '1'       # fail PR nếu lockfile chứa vuln CRITICAL (chưa có fix)
+          ignore-unfixed: true
+          format: table

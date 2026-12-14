@@ -1,0 +1,13 @@
+# Remotion & Playwright build outputs
+node_modules/
+out/
+public/*.mp4
+public/timeline.json
+test-results/
+playwright-report/
+blob-report/
+.cache/
+.remotion/
+.playwright-browsers/
+*.webm
+*.mp4
